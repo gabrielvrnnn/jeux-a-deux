@@ -36,6 +36,19 @@ h1,h2,h3,.big3,.card b,.card i,#info,#tot,.px,.nm{font-family:"Lilita One",Nunit
 #lien .code{display:flex;gap:7px;justify-content:center}#lien .code i{font:400 50px/1 "Lilita One",Nunito,sans-serif;background:#ffe45c;border:4px solid #2b1b3f;border-radius:15px;box-shadow:0 5px 0 #2b1b3f;padding:9px 0 11px;width:54px}
 #lien input{font:400 44px/1 "Lilita One",Nunito,sans-serif;letter-spacing:10px;text-align:center;width:100%;border:4px solid #2b1b3f;border-radius:17px;padding:9px 0;background:#fff;color:#2b1b3f}
 #lret{color:#fff;font-size:18px;padding:12px 20px;font-weight:800}
+#lien .se{display:flex;gap:10px}#lien .se button{flex:1;font:400 24px "Lilita One",Nunito,sans-serif;padding:11px 6px 13px;border:4px solid #2b1b3f;border-radius:17px;background:#fff;opacity:.65}#lien #tcm button{font-size:19px}#lien .se button.on{background:#ffc93c;opacity:1}
+#tri{display:flex;gap:12px;margin-top:12px}#tri .big3{flex:1;font-size:19px;padding:9px 6px 11px;min-width:0}#tri .big3[hidden]{display:none}
+#rea{position:absolute;display:none;z-index:12;right:calc(var(--r) + 14px);bottom:calc(var(--b) + 16px);width:62px;height:62px;border-radius:50%;border:4px solid #2b1b3f;background:#ffe45c;box-shadow:0 4px 0 #2b1b3f;padding:0;overflow:hidden}#rea svg,#reb svg{display:block;width:100%;height:100%}
+#app.duo #rea{display:block}#app.duo #lien.on~#rea,#app.duo #souv.on~#rea,#app.duo #perdu.on~#rea{display:none}
+#app.duo #game.on~#rea{right:calc(var(--r) + 4px);top:calc(var(--t) + 2px);bottom:auto;width:42px;height:36px;border-radius:13px;border-width:3px;box-shadow:none}#app.duo #bar{padding-right:52px}
+#reb{position:absolute;display:none;z-index:13;right:calc(var(--r) + 8px);bottom:calc(var(--b) + 88px);background:#fff4e4;border:4px solid #2b1b3f;border-radius:20px;box-shadow:0 5px 0 #2b1b3f;padding:6px;gap:4px}#reb.on{display:flex}#reb button{width:min(54px,14vmin);height:58px;padding:0}#app.duo #game.on~#reb{top:calc(var(--t) + 46px);bottom:auto}
+.rv{position:absolute;z-index:14;top:calc(var(--t) + 48px);width:112px;text-align:center;pointer-events:none;animation:rv 2.3s both}.rv.r0{left:calc(var(--l) + 10px)}.rv.r1{right:calc(var(--r) + 10px)}.rv svg{display:block;width:100%;height:112px}.rv b{display:inline-block;background:#fff;border:3px solid #2b1b3f;border-radius:13px;padding:2px 9px 3px;margin-top:-10px;position:relative;font:400 17px "Lilita One",Nunito,sans-serif;white-space:nowrap}
+@keyframes rv{0%{transform:scale(.2);opacity:0}10%{transform:scale(1.15) rotate(-6deg);opacity:1}18%{transform:rotate(5deg)}26%{transform:rotate(-5deg)}34%{transform:rotate(4deg)}42%,88%{transform:none;opacity:1}100%{transform:translateY(-20px);opacity:0}}
+#souv{background:#fff4e4;overflow-y:auto;flex-direction:column;-webkit-overflow-scrolling:touch}.sv{width:100%;max-width:560px;margin:0 auto;padding:16px 16px 28px;display:flex;flex-direction:column;gap:12px}.sv h2{font-size:34px;text-align:center}.sv h3{margin:10px 0 0}.sv .rien{text-align:center;font-size:18px;line-height:1.5;padding:40px 0}
+.sv .tete{display:flex;border:4px solid #2b1b3f;border-radius:24px;overflow:hidden;box-shadow:0 5px 0 #2b1b3f}.sv .tete>div{flex:1;text-align:center;padding:10px 4px 8px;color:#fff}.sv .t0{background:#f2494f}.sv .t1{background:#3b74f2}.sv .tete svg{height:96px;width:100%;display:block}.sv .tete b{display:block;font:400 50px/1 "Lilita One",Nunito,sans-serif}.sv .tete span{font:400 20px "Lilita One",Nunito,sans-serif}
+.tus{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tu{background:#fff;border:3px solid #2b1b3f;border-radius:17px;padding:8px 6px 10px;text-align:center;min-width:0}.tu small{display:block;font-size:14px}.tu b{font:400 23px/1.15 "Lilita One",Nunito,sans-serif;overflow-wrap:anywhere}.tu i{font-style:normal}
+.bn,.lg{display:flex;align-items:center;gap:10px;background:var(--c,#fff);border:3px solid #2b1b3f;border-radius:17px;padding:7px 10px}.bn>div,.lg>div{flex:1;min-width:0}.bn>svg:first-child{width:62px;height:66px;flex:none}.bn>svg:last-child,.lg>svg{width:84px;height:56px;flex:none;border:3px solid #2b1b3f;border-radius:12px;background:#fff}.bn small,.bn span,.lg span{display:block;font-size:14px}.bn b,.lg b{display:block;font:400 19px/1.15 "Lilita One",Nunito,sans-serif}
+.ba{display:flex;height:24px;border:3px solid #2b1b3f;border-radius:9px;overflow:hidden;margin-top:4px}.ba i{font:400 15px/18px "Lilita One",Nunito,sans-serif;color:#fff;text-align:center;background:#f2494f;min-width:0}.ba i+i{background:#3b74f2}
 .pul{animation:pt 1.4s infinite}@keyframes pt{50%{opacity:.35}}
 #perdu{position:absolute;inset:0;background:rgba(43,27,63,.82);display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#fff;text-align:center;padding:20px;z-index:20}#perdu.on{display:flex}#perdu h2{font-size:30px}#perdu button{color:#fff;font-size:18px;font-weight:800;padding:12px 20px}
 #annonce{position:absolute;left:50%;top:calc(var(--t) + 12px);transform:translate(-50%,-90px);background:#23a455;color:#fff;border:4px solid #2b1b3f;border-radius:18px;padding:8px 18px;font:400 20px "Lilita One",Nunito,sans-serif;transition:transform .3s;z-index:30;white-space:nowrap;pointer-events:none}#annonce.on{transform:translate(-50%,0)}
@@ -123,6 +136,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;displa
     <p id="mod">Touchez vos têtes pour les changer</p>
     <div id="two"><button id="tnoi" class="big3" style="--c:#f2494f">Tournoi</button><button id="rnd" class="big3" style="--c:#8b5cf0">Au pif</button></div>
     <button id="net" class="big3" style="--c:#3b74f2"></button>
+    <div id="tri"><button id="ami" class="big3" style="--c:#23a455" hidden></button><button id="sou" class="big3" style="--c:#e8842a">Nos souvenirs</button></div>
     <h3>Duels<small id="cou">Téléphone couché</small></h3><div id="fast" class="cards"></div>
     <h3>Tranquilles<small>Chacun son tour</small></h3><div id="slow" class="cards"></div>
     <h3>Top secret<small>On cache son jeu</small></h3><div id="secr" class="cards"></div>
@@ -139,6 +153,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;displa
   <div id="bas"><button id="pret" class="big3" style="--c:#f2494f">C’est nous !</button><button id="pif" class="big3" style="--c:#8b5cf0">Au pif</button></div>
 </div>
 <div id="lien" class="screen"></div>
+<div id="souv" class="screen"></div>
 <div id="game" class="screen">
   <div id="bar"><button id="back" aria-label="Pause"><svg viewBox="0 0 18 22"><path d="M4,3V19M14,3V19" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg></button><span id="info"></span><span id="tot"></span></div>
   <div id="stage">
@@ -148,6 +163,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;displa
 </div>
 <div id="perdu"><h2 id="pdt"></h2><p class="pul">On essaie de se retrouver. Gardez les deux jeux ouverts.</p><p id="pdc"></p><button id="pdq">Quitter</button></div>
 <div id="annonce"></div>
+<button id="rea" aria-label="Envoyer une réaction"></button><div id="reb"></div>
 </div>
 
 <script>
@@ -161,16 +177,19 @@ const store={
   set(k,v){mem[k]=v;try{localStorage.setItem('jad_'+k,JSON.stringify(v))}catch(e){}}
 };
 const R=(a,b)=>a+Math.random()*(b-a), pick=a=>a[Math.random()*a.length|0], clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const ANCIEN={qui:60,quih:62,pref:36,prefh:50,mot:64,pmot:30,front0m:60,front0h:40,front1m:50,front1h:25,front2m:40,front2h:20};
 // pioche sans répétition, mémorisée d'une partie à l'autre
 function draw1(key,n){
   let d=store.get('p_'+key,[]);if(!Array.isArray(d))d=[];d=d.filter(i=>i<n);
+  // des questions ont été ajoutées depuis : on les mélange à ce qui restait
+  const m=store.get('n_'+key,0);if(m!==n){store.set('n_'+key,n);if(d.length)for(let i=m||ANCIEN[key]||n;i<n;i++)d.splice(Math.random()*(d.length+1)|0,0,i)}
   if(!d.length){d=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.random()*(i+1)|0;[d[i],d[j]]=[d[j],d[i]]}}
   const v=d.pop();store.set('p_'+key,d);return v;
 }
 
 /* ---------- son ---------- */
 let sound=store.get('sound',false),ac=null;
-function beep(f,d=.08,type='square',to=f){evt('b',f,d,type,to);if(cache_(1))return;
+function beep(f,d=.08,type='square',to=f){if(MUET)return;evt('b',f,d,type,to);if(cache_(1))return;
   if(!sound)return;
   try{
     ac=ac||new (window.AudioContext||window.webkitAudioContext)();
@@ -454,11 +473,11 @@ function para(s,a,b,size,mw,c=INK){ // texte centré sur plusieurs lignes, autou
   for(const seg of s.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0').split('\n')){let l='';for(const w of seg.split(' ')){const t=l?l+' '+w:w;if(l&&x.measureText(t).width>mw){L.push(l);l=w}else l=t}L.push(l)}
   const lh=size*1.2;L.forEach((l,i)=>txt(l,a,b+(i-(L.length-1)/2)*lh,size,c));return L.length*lh;
 }
-function pop(s,a,b,c=INK){evt('p',s,a,b,c);if(cache_(1))return;parts.push({s,x:a,y:b,vy:-60,t:1,c})}
+function pop(s,a,b,c=INK){if(MUET)return;evt('p',s,a,b,c);if(cache_(1))return;parts.push({s,x:a,y:b,vy:-60,t:1,c})}
 function gros_(s,a,b,z,c='#fff'){font(z);x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';x.lineWidth=z*.24;x.strokeStyle=INK;x.strokeText(s,a,b);x.fillStyle=c;x.fillText(s,a,b)}
 // onomatopée dans une étoile
-function bim(s,a,b){evt('i',s,a,b);parts.push({s,x:a,y:b,vy:0,t:.7,bim:1})}
-function confettis(w){evt('c',w);const c=w===null?['#ffc93c','#5fd0c5','#ff7a8a','#8b5cf0']:[COL[w],COL[w],'#ffc93c','#fff'];for(let i=0;i<70;i++)parts.push({x:R(0,W),y:R(-160,-10),vx:R(-40,40),vy:R(170,340),t:R(1.8,3),c:pick(c),conf:R(7,13),r:R(0,6),vr:R(-7,7)})}
+function bim(s,a,b){if(MUET)return;evt('i',s,a,b);parts.push({s,x:a,y:b,vy:0,t:.7,bim:1})}
+function confettis(w){if(MUET)return;evt('c',w);const c=w===null?['#ffc93c','#5fd0c5','#ff7a8a','#8b5cf0']:[COL[w],COL[w],'#ffc93c','#fff'];for(let i=0;i<70;i++)parts.push({x:R(0,W),y:R(-160,-10),vx:R(-40,40),vy:R(170,340),t:R(1.8,3),c:pick(c),conf:R(7,13),r:R(0,6),vr:R(-7,7)})}
 // boutons dessinés dans le canvas : redéclarés à chaque image
 let btns=[];
 function btn(id,cx,cy,w,h,s,c='#fff',tc=INK,size=20){
@@ -466,13 +485,14 @@ function btn(id,cx,cy,w,h,s,c='#fff',tc=INK,size=20){
   if(s!=='')txt(s,cx,cy+1,size,tc);btns.push({id,a:cx-w/2,b:cy-h/2,w,h})
 }
 const hit=(a,b)=>{if(HV)return HV[0];const q=btns.find(q=>a>=q.a&&a<=q.a+q.w&&b>=q.b&&b<=q.b+q.h);return q&&q.id};
+const lui=p=>NET&&p!==NET.me; // joueur qui tient l'autre téléphone
 // gros bouton de chaque joueur dans les duels (toute sa moitié d'écran marche)
-const pad=p=>[p?W-84:84,H-86];
-function drawPad(p,s){const[a,b]=pad(p),on=!!held(p),y=b+(on?6:0);disc(a,b+9,62,INK);disc(a,b+7,62,COLD[p],INK,4);disc(a,y,62,COL[p],INK,4);x.strokeStyle='#ffffff66';x.lineWidth=6;x.lineCap='round';x.beginPath();x.arc(a,y,50,3.6,5);x.stroke();txt(s,a,y+2,s.length>7?22:26)}
+// reliés : un grand bouton pour soi, un petit témoin pour l'autre
+const pad=p=>NET?lui(p)?[p?W-46:46,H-48]:[p?W-98:98,H-102]:[p?W-84:84,H-86];
+function drawPad(p,s){const[a,b]=pad(p),on=!!held(p),R=!NET?62:lui(p)?26:82,k=R/62,y=b+(on?6*k:0);disc(a,b+9*k,R,INK);disc(a,b+7*k,R,COLD[p],INK,4);disc(a,y,R,COL[p],INK,4);x.strokeStyle='#ffffff66';x.lineWidth=6*k;x.lineCap='round';x.beginPath();x.arc(a,y,R-12*k,3.6,5);x.stroke();if(R>30)txt(s,a,y+2,(s.length>7?22:26)*(NET?1.25:1))}
 function pilule(s,X,Y,p=null,z=20){font(z);while(z>12&&x.measureText(s).width+z*1.8>W-14)font(--z);const w=x.measureText(s).width+z*1.8,h=z*2;rect(X-w/2-3,Y-h/2-3,w+6,h+8,INK,h/2+3);rect(X-w/2,Y-h/2,w,h,p===null?'#fff':COL[p],h/2);txt(s,X,Y+1,z,p===null?INK:'#fff')}
 const pill=(p,s)=>pilule(s,W/2,27,p,20);
 // jeux au tour par tour : un panneau par joueur, à chaque bout
-const lui=p=>NET&&p!==NET.me; // joueur qui tient l'autre téléphone
 function cotes(j,w,bas,mo){
   fd('motif','#fff1d2');const l=land();
   for(const p of[0,1]){const on=p===j,m=w?(on?'rire':'triste'):on&&mo?mo:'';
@@ -609,7 +629,7 @@ G.reflexe={
     disc(W/2,Y+10,176,'#2b1b3f33');disc(W/2,Y,172,'#fff',INK,6);disc(W/2,Y,132,go?'#ffe45c':'#eef0f7','#cfd3e4',5);
     if(go)sp('pizza',W/2,Y,230,{r:bat(14,.05)});
     else if(this.ph==='faux'){sp(this.f[0],W/2,this.f[1]?Y-22:Y,this.f[1]?160:210);if(this.f[1]){const s=this.f[1];pilule(s,W/2,Y+104,null,24)}}
-    else if(res){if(w===null)sp('pizza',W/2,Y-40,120);else tet(w,W/2,Y-34,120,{m:'rire',l:0});para(this.msg,W/2,Y+72,24,250)}
+    else if(res){if(w===null)sp('pizza',W/2,Y-40,120);else tet(w,W/2,Y-46,w!==null&&JO[w].h==='long'?84:100,{m:'rire',l:0});para(this.msg,W/2,Y+72,24,236)}
     else sp('cloche',W/2,Y+4,240,{r:bat(22,this.t<.5?.03:0)});
     for(const p of[0,1])tet(p,p?W-92:92,H*.33,132,{m:!res||w===null?(go?'oh':'dents'):p===w?'rire':'triste',sy:1+bat(3,.02,p)});
     drawPad(0,'PIZZA !');drawPad(1,'PIZZA !');
@@ -738,10 +758,10 @@ G.morpion={
 };
 
 /* ---------- 7. qui de nous deux ---------- */
-const QUI=['Qui ronfle le plus ?','Qui mourrait en premier dans un film d’horreur ?','Qui met le plus de temps à se préparer ?','Qui a déjà pleuré devant une pub ?','Qui vole les frites de l’autre ?','Qui se perd même avec le GPS ?','Qui parle à voix haute aux animaux ?','Qui a toujours froid ?','Qui râle le plus dans les transports ?','Qui oublierait son passeport ?','Qui chante le plus faux sous la douche ?','Qui finirait en garde à vue par accident ?','Qui met trois heures à choisir un film ?','Qui s’endort devant ce même film ?','Qui est nul avec les prénoms ?','Qui prend toute la couverture ?','Qui survivrait le moins longtemps sans téléphone ?','Qui ferait un discours gênant à un mariage ?','Qui achète des trucs inutiles sur Internet ?','Qui a la pire playlist ?','Qui laisse traîner ses chaussettes ?','Qui applaudit à l’atterrissage ?','Qui triche aux jeux de société ?','Qui a la main la plus lourde sur le fromage ?','Qui pète et accuse l’autre ?','Qui se ferait arnaquer par un faux prince ?','Qui parle le plus fort au téléphone ?','Qui a peur d’une minuscule araignée ?','Qui ferait la pire coupe de cheveux à l’autre ?','Qui dit « j’arrive » en étant encore sous la douche ?','Qui mange le plus salement ?','Qui se lèverait la nuit pour un bout de gâteau ?','Qui a le rire le plus bizarre ?','Qui gagnerait un concours de rots ?','Qui a 4 000 mails non lus ?','Qui adopterait douze chats ?','Qui tiendrait le plus longtemps sur une île déserte ?','Qui danse comme un parent à un mariage ?','Qui commence des séries sans les finir ?','Qui spoile sans faire exprès ?','Qui a toujours raison (selon soi-même) ?','Qui casse le plus de verres ?','Qui remet une assiette sale dans le placard ?','Qui envoie des messages vocaux de six minutes ?','Qui parle en dormant ?','Qui ferait le pire pilote de cet avion ?','Qui goûte la nourriture du chien « pour voir » ?','Qui a déjà fait semblant de comprendre pendant une heure ?','Qui se plaint d’avoir trop mangé, puis prend un dessert ?','Qui garde des câbles « au cas où » ?','Qui boude le plus longtemps ?','Qui met cinq réveils et n’en entend aucun ?','Qui stalke les ex des autres ?','Qui perdrait contre une oie ?','Qui répond « et toi ? » au serveur qui dit bon appétit ?','Qui lit les avis pendant une heure avant d’acheter une éponge ?','Qui serait la pire baby-sitter ?','Qui transpire le plus ?','Qui se regarde dans toutes les vitrines ?','Qui a le plus envie de faire pipi, là, maintenant ?'];
+const QUI=['Qui ronfle le plus ?','Qui mourrait en premier dans un film d’horreur ?','Qui met le plus de temps à se préparer ?','Qui a déjà pleuré devant une pub ?','Qui vole les frites de l’autre ?','Qui se perd même avec le GPS ?','Qui parle à voix haute aux animaux ?','Qui a toujours froid ?','Qui râle le plus dans les transports ?','Qui oublierait son passeport ?','Qui chante le plus faux sous la douche ?','Qui finirait en garde à vue par accident ?','Qui met trois heures à choisir un film ?','Qui s’endort devant ce même film ?','Qui est nul avec les prénoms ?','Qui prend toute la couverture ?','Qui survivrait le moins longtemps sans téléphone ?','Qui ferait un discours gênant à un mariage ?','Qui achète des trucs inutiles sur Internet ?','Qui a la pire playlist ?','Qui laisse traîner ses chaussettes ?','Qui applaudit à l’atterrissage ?','Qui triche aux jeux de société ?','Qui a la main la plus lourde sur le fromage ?','Qui pète et accuse l’autre ?','Qui se ferait arnaquer par un faux prince ?','Qui parle le plus fort au téléphone ?','Qui a peur d’une minuscule araignée ?','Qui ferait la pire coupe de cheveux à l’autre ?','Qui dit « j’arrive » en étant encore sous la douche ?','Qui mange le plus salement ?','Qui se lèverait la nuit pour un bout de gâteau ?','Qui a le rire le plus bizarre ?','Qui gagnerait un concours de rots ?','Qui a 4 000 mails non lus ?','Qui adopterait douze chats ?','Qui tiendrait le plus longtemps sur une île déserte ?','Qui danse comme un parent à un mariage ?','Qui commence des séries sans les finir ?','Qui spoile sans faire exprès ?','Qui a toujours raison (selon soi-même) ?','Qui casse le plus de verres ?','Qui remet une assiette sale dans le placard ?','Qui envoie des messages vocaux de six minutes ?','Qui parle en dormant ?','Qui ferait le pire pilote de cet avion ?','Qui goûte la nourriture du chien « pour voir » ?','Qui a déjà fait semblant de comprendre pendant une heure ?','Qui se plaint d’avoir trop mangé, puis prend un dessert ?','Qui garde des câbles « au cas où » ?','Qui boude le plus longtemps ?','Qui met cinq réveils et n’en entend aucun ?','Qui stalke les ex des autres ?','Qui perdrait contre une oie ?','Qui répond « et toi ? » au serveur qui dit bon appétit ?','Qui lit les avis pendant une heure avant d’acheter une éponge ?','Qui serait la pire baby-sitter ?','Qui transpire le plus ?','Qui se regarde dans toutes les vitrines ?','Qui a le plus envie de faire pipi, là, maintenant ?','Qui mangerait le dernier morceau sans demander ?','Qui parle pendant les films ?','Qui a la conduite la plus dangereuse ?','Qui serait éliminé en premier à Koh-Lanta ?','Qui a le plus de vêtements jamais portés ?','Qui oublie toujours les anniversaires ?','Qui se fait le plus de films pour rien ?','Qui dit « encore cinq minutes » pendant une heure ?','Qui rate même les pâtes ?','Qui se croit malade après avoir lu Internet ?','Qui ferait un scandale pour une erreur de 50 centimes ?','Qui répond aux messages trois jours après ?','Qui rit à ses propres blagues ?','Qui a peur en avion, mais fait semblant que non ?','Qui survivrait à une invasion de zombies ?','Qui serait le premier à devenir zombie ?','Qui met le plus de sauce ?','Qui a le plus mauvais caractère le matin ?','Qui a le plus mauvais caractère le ventre vide ?','Qui ferait la meilleure star de téléréalité ?','Qui suit une recette sans jamais la suivre ?','Qui dépense tout le premier jour des vacances ?','Qui prend 300 photos et n’en trie aucune ?','Qui aurait le plus de mal à garder un secret ?','Qui pleure en premier devant un dessin animé ?','Qui fait semblant de ne pas voir la poubelle pleine ?','Qui choisit toujours la mauvaise file au supermarché ?','Qui parle à son ordinateur quand il bugue ?','Qui se ferait virer d’une bibliothèque ?','Qui a déjà dit bonjour à quelqu’un qui ne lui parlait pas ?','Qui a le plus de cicatrices ridicules ?','Qui serait incapable de monter un meuble sans crier ?','Qui prend trop de bagages ?','Qui a oublié un truc important aujourd’hui ?','Qui ferait un excellent espion ?','Qui ferait un espion catastrophique ?','Qui tombe le plus souvent sans raison ?','Qui commande « juste une salade » puis pique dans l’assiette de l’autre ?','Qui laisse trois gouttes dans la bouteille pour ne pas la jeter ?','Qui dit « on part dans cinq minutes » ?','Qui a la plus grande capacité à dormir n’importe où ?','Qui pourrait vivre en pyjama ?','Qui donnerait un prénom ridicule à son enfant ?','Qui se vante le plus ?','Qui perd le plus mal ?','Qui gagne de la façon la plus insupportable ?','Qui irait parler à un inconnu dans l’avion ?','Qui s’est déjà enfermé dehors ?','Qui a le meilleur alibi, tout le temps ?','Qui serait le chef d’une secte ?','Qui rejoindrait la secte par curiosité ?','Qui croit encore pouvoir faire le grand écart ?','Qui a un avis sur absolument tout ?','Qui adopterait un pigeon blessé ?','Qui a mis le plus de temps à comprendre ce jeu ?'];
 // version hard : entre adultes consentants
-const QUIH=['Qui embrasse le mieux ?','Qui a déjà simulé ?','Qui a le tableau de chasse le plus long ?','Qui a déjà oublié le prénom au réveil ?','Qui enverrait un nude à la mauvaise personne ?','Qui a le plus de vieux dossiers dans son téléphone ?','Qui craquerait en premier pour son ex ?','Qui a déjà couché avec quelqu’un de son boulot ?','Qui fait le plus de bruit au lit ?','Qui s’endort juste après ?','Qui dirait oui à un plan à trois ?','Qui a déjà dragué pour avoir un verre gratuit ?','Qui a déjà ghosté quelqu’un après une nuit ?','Qui a l’historique de navigation le plus gênant ?','Qui oserait les toilettes de cet avion ?','Qui a la pire technique de drague ?','Qui a déjà eu un crush sur le parent d’un pote ?','Qui a déjà fait le mur pour rejoindre quelqu’un ?','Qui a le fantasme le plus bizarre ?','Qui domine ?','Qui finirait à poil en premier au strip-poker ?','Qui a déjà fait ça dans une voiture ?','Qui a déjà fait ça chez ses parents, sans un bruit ?','Qui a déjà appelé quelqu’un par le mauvais prénom, au pire moment ?','Qui a déjà pris un râteau monumental ?','Qui a le plus gros appétit (et on ne parle pas du plateau-repas) ?','Qui tiendrait le moins longtemps sans sexe ?','Qui a déjà embrassé deux personnes le même soir ?','Qui a déjà regretté dès le lendemain matin ?','Qui se ferait surprendre en plein acte ?','Qui a déjà menti sur son nombre de conquêtes ?','Qui a déjà fouillé le téléphone de l’autre ?','Qui aurait un compte secret sur un site coquin ?','Qui est le plus jaloux, sans l’avouer ?','Qui a déjà couché dès le premier soir ?','Qui a déjà fait semblant de dormir pour y échapper ?','Qui possède le tiroir de table de nuit le plus intéressant ?','Qui a le plus beau cul ?','Qui serait la star d’une émission de téléréalité torride ?','Qui a déjà envoyé « tu dors ? » à 2 h du matin ?','Qui a déjà répondu à un « tu dors ? » à 2 h du matin ?','Qui ferait le meilleur strip-tease ?','Qui ferait le pire strip-tease ?','Qui a déjà fini une soirée sans ses sous-vêtements ?','Qui se laisserait attacher ?','Qui prendrait les commandes avec des menottes ?','Qui a déjà pensé à quelqu’un d’autre pendant ?','Qui irait sur une plage naturiste sans hésiter ?','Qui a déjà vomi pendant un rencard ?','Qui a déjà quitté quelqu’un par message ?','Qui coucherait pour un million d’euros ?','Qui coucherait pour 200 euros et un kebab ?','Qui a la libido d’un panda ?','Qui a la libido d’un lapin ?','Qui a déjà fait un truc illégal et ne l’a jamais dit ?','Qui a trompé, ou le ferait le plus facilement ?','Qui a déjà couché avec quelqu’un dont l’autre ignore tout ?','Qui drague sans s’en rendre compte (soi-disant) ?','Qui a la pire gueule de bois au compteur ?','Qui a le plus mauvais goût en mecs ou en meufs ?','Qui est le plus chaud, là, tout de suite ?','Qui rougit en premier avec ce jeu ?'];
-const PREFH=[['Faire l’amour toujours dans le noir','Faire l’amour toujours en pleine lumière'],['Plus jamais de sexe','Plus jamais de fromage, d’alcool ni de dessert'],['Que tes parents te surprennent','Surprendre tes parents'],['Lire tes sextos à voix haute à Noël','Montrer ton historique à ton patron'],['Un plan à trois avec deux inconnus','Un plan à trois avec deux ex'],['Un coup d’un soir inoubliable','Dix ans de sexe correct'],['Crier le mauvais prénom','Entendre le mauvais prénom'],['Toujours finir en deux minutes','Que ça dure toujours trois heures'],['Coucher avec ton pire ennemi','Que ton pire ennemi couche avec ton ex'],['Un nude envoyé au groupe famille','Un nude envoyé au groupe du boulot'],['Embrasser quelqu’un qui sent l’ail','Embrasser quelqu’un qui sent le tabac froid'],['Les menottes','Le bandeau sur les yeux'],['Attacher','Être attaché'],['Dans l’avion','Sur la plage, avec le sable partout'],['Un an sans sexe','Un an sans téléphone'],['Connaître tout son passé amoureux','Ne jamais rien savoir'],['Sortir avec quelqu’un de canon et bête','Sortir avec quelqu’un de moche et génial'],['Avoir un orgasme à chaque éternuement','Éternuer à chaque orgasme'],['Péter pendant l’acte','Rire nerveusement pendant tout l’acte'],['Que tes voisins t’entendent toujours','Entendre toujours tes voisins'],['Un partenaire qui commente tout','Un partenaire totalement muet'],['Finir la soirée avec ton ex','Finir la soirée avec l’ex de ton pote'],['Recoucher avec ton premier amour','Recoucher avec ton pire coup'],['Un strip-tease devant tes collègues','Un strip-tease de tes collègues'],['Montrer ta galerie photo','Montrer tes messages supprimés'],['Avouer ton nombre de conquêtes','Avouer ton pire fantasme'],['Savoir que l’autre a simulé','Ne jamais le savoir'],['Une nuit avec une star ivre','Une semaine de vacances avec ton crush, en amis'],['Toujours au-dessus','Toujours en dessous'],['Le matin, haleine comprise','Le soir, fatigue comprise'],['Des préliminaires de deux heures','Zéro préliminaire'],['Te faire larguer par message','Te faire larguer au restaurant, devant tout le monde'],['Être en couple avec un jaloux','Être en couple avec quelqu’un qui s’en fiche'],['Avoir l’accent de ta grand-mère au lit','Avoir le rire de ton oncle au lit'],['Coucher avec un clown maquillé','Coucher avec un mime, sans un bruit'],['Une sextape qui fuite, mais tu es superbe','Une photo de toi aux toilettes qui fuite'],['Te baigner à poil devant tes amis','Aller en réunion sans pantalon'],['Payer pour coucher','Être payé pour coucher'],['Ton ex au mariage','Ton ex comme patron'],['Une langue de chat','Des mains de pirate'],['Lécher de la chantilly sur l’autre','Lécher du Nutella sur l’autre'],['Un massage qui dérape','Une engueulade qui dérape'],['Être irrésistible, mais seulement pour les plus de 70 ans','N’attirer que tes collègues'],['Draguer en alexandrins','Draguer en criant'],['Faire l’amour en chaussettes','Faire l’amour en doudoune'],['Que ton chien regarde','Que ta grand-mère appelle'],['Un baiser de dix minutes','Une nuit de dix minutes'],['Tromper et l’avouer','Être trompé sans le savoir'],['Dormir nu chez tes beaux-parents','Croiser tes beaux-parents nus'],['Action, avec la personne à côté de toi','Vérité, avec la personne à côté de toi']];
+const QUIH=['Qui embrasse le mieux ?','Qui a déjà simulé ?','Qui a le tableau de chasse le plus long ?','Qui a déjà oublié le prénom au réveil ?','Qui enverrait un nude à la mauvaise personne ?','Qui a le plus de vieux dossiers dans son téléphone ?','Qui craquerait en premier pour son ex ?','Qui a déjà couché avec quelqu’un de son boulot ?','Qui fait le plus de bruit au lit ?','Qui s’endort juste après ?','Qui dirait oui à un plan à trois ?','Qui a déjà dragué pour avoir un verre gratuit ?','Qui a déjà ghosté quelqu’un après une nuit ?','Qui a l’historique de navigation le plus gênant ?','Qui oserait les toilettes de cet avion ?','Qui a la pire technique de drague ?','Qui a déjà eu un crush sur le parent d’un pote ?','Qui a déjà fait le mur pour rejoindre quelqu’un ?','Qui a le fantasme le plus bizarre ?','Qui domine ?','Qui finirait à poil en premier au strip-poker ?','Qui a déjà fait ça dans une voiture ?','Qui a déjà fait ça chez ses parents, sans un bruit ?','Qui a déjà appelé quelqu’un par le mauvais prénom, au pire moment ?','Qui a déjà pris un râteau monumental ?','Qui a le plus gros appétit (et on ne parle pas du plateau-repas) ?','Qui tiendrait le moins longtemps sans sexe ?','Qui a déjà embrassé deux personnes le même soir ?','Qui a déjà regretté dès le lendemain matin ?','Qui se ferait surprendre en plein acte ?','Qui a déjà menti sur son nombre de conquêtes ?','Qui a déjà fouillé le téléphone de l’autre ?','Qui aurait un compte secret sur un site coquin ?','Qui est le plus jaloux, sans l’avouer ?','Qui a déjà couché dès le premier soir ?','Qui a déjà fait semblant de dormir pour y échapper ?','Qui possède le tiroir de table de nuit le plus intéressant ?','Qui a le plus beau cul ?','Qui serait la star d’une émission de téléréalité torride ?','Qui a déjà envoyé « tu dors ? » à 2 h du matin ?','Qui a déjà répondu à un « tu dors ? » à 2 h du matin ?','Qui ferait le meilleur strip-tease ?','Qui ferait le pire strip-tease ?','Qui a déjà fini une soirée sans ses sous-vêtements ?','Qui se laisserait attacher ?','Qui prendrait les commandes avec des menottes ?','Qui a déjà pensé à quelqu’un d’autre pendant ?','Qui irait sur une plage naturiste sans hésiter ?','Qui a déjà vomi pendant un rencard ?','Qui a déjà quitté quelqu’un par message ?','Qui coucherait pour un million d’euros ?','Qui coucherait pour 200 euros et un kebab ?','Qui a la libido d’un panda ?','Qui a la libido d’un lapin ?','Qui a déjà fait un truc illégal et ne l’a jamais dit ?','Qui a trompé, ou le ferait le plus facilement ?','Qui a déjà couché avec quelqu’un dont l’autre ignore tout ?','Qui drague sans s’en rendre compte (soi-disant) ?','Qui a la pire gueule de bois au compteur ?','Qui a le plus mauvais goût en mecs ou en meufs ?','Qui est le plus chaud, là, tout de suite ?','Qui rougit en premier avec ce jeu ?','Qui a le regard le plus coquin ?','Qui garde encore des photos de ses ex ?','Qui a déjà dit « je t’aime » trop tôt ?','Qui a déjà dit « je t’aime » pour avoir la paix ?','Qui fait le plus durer le plaisir ?','Qui a déjà regardé l’heure pendant ?','Qui a la meilleure technique pour réveiller l’autre ?','Qui prend toute la place après ?','Qui a le sous-vêtement le plus honteux ?','Qui a déjà dragué quelqu’un juste pour l’ego ?','Qui parle le plus pendant ?','Qui rirait au pire moment ?','Qui a déjà eu un coup de cœur pour un prof ?','Qui pourrait séduire un douanier ?','Qui a déjà fait une crise de jalousie pour un like ?','Qui a déjà espionné un profil jusqu’en 2014 ?','Qui serait le plus à l’aise dans un club échangiste ?','Qui a déjà eu une panne, ou inventé une migraine ?','Qui a la meilleure descente, et les pires conséquences ?','Qui a déjà embrassé quelqu’un pour gagner un pari ?','Qui a déjà fait le « walk of shame » en tenue de soirée ?','Qui ferait craquer toute une équipe de rugby ?','Qui a les mains les plus baladeuses ?','Qui propose le plus souvent ?','Qui refuse le plus souvent ?','Qui a déjà googlé une position ?','Qui s’est déjà fait mal en essayant une position ?','Qui a déjà cassé un lit ?','Qui a un ou une ex qu’on ne doit surtout pas évoquer ?','Qui est le plus romantique, quand personne ne regarde ?','Qui serait le plus cher à l’heure ?','Qui a déjà fait semblant d’être célibataire ?','Qui a déjà eu deux rencards le même jour ?','Qui est le plus sensible derrière les oreilles ?','Qui a déjà chauffé quelqu’un pour rien ?','Qui voudrait qu’on éteigne la lumière ?','Qui a déjà envoyé un message chaud et l’a regretté dans la seconde ?','Qui embrasserait un inconnu pour un surclassement ?','Qui a déjà pensé à un truc sale pendant ce vol ?','Qui mérite un massage, là, maintenant ?'];
+const PREFH=[['Faire l’amour toujours dans le noir','Faire l’amour toujours en pleine lumière'],['Plus jamais de sexe','Plus jamais de fromage, d’alcool ni de dessert'],['Que tes parents te surprennent','Surprendre tes parents'],['Lire tes sextos à voix haute à Noël','Montrer ton historique à ton patron'],['Un plan à trois avec deux inconnus','Un plan à trois avec deux ex'],['Un coup d’un soir inoubliable','Dix ans de sexe correct'],['Crier le mauvais prénom','Entendre le mauvais prénom'],['Toujours finir en deux minutes','Que ça dure toujours trois heures'],['Coucher avec ton pire ennemi','Que ton pire ennemi couche avec ton ex'],['Un nude envoyé au groupe famille','Un nude envoyé au groupe du boulot'],['Embrasser quelqu’un qui sent l’ail','Embrasser quelqu’un qui sent le tabac froid'],['Les menottes','Le bandeau sur les yeux'],['Attacher','Être attaché'],['Dans l’avion','Sur la plage, avec le sable partout'],['Un an sans sexe','Un an sans téléphone'],['Connaître tout son passé amoureux','Ne jamais rien savoir'],['Sortir avec quelqu’un de canon et bête','Sortir avec quelqu’un de moche et génial'],['Avoir un orgasme à chaque éternuement','Éternuer à chaque orgasme'],['Péter pendant l’acte','Rire nerveusement pendant tout l’acte'],['Que tes voisins t’entendent toujours','Entendre toujours tes voisins'],['Un partenaire qui commente tout','Un partenaire totalement muet'],['Finir la soirée avec ton ex','Finir la soirée avec l’ex de ton pote'],['Recoucher avec ton premier amour','Recoucher avec ton pire coup'],['Un strip-tease devant tes collègues','Un strip-tease de tes collègues'],['Montrer ta galerie photo','Montrer tes messages supprimés'],['Avouer ton nombre de conquêtes','Avouer ton pire fantasme'],['Savoir que l’autre a simulé','Ne jamais le savoir'],['Une nuit avec une star ivre','Une semaine de vacances avec ton crush, en amis'],['Toujours au-dessus','Toujours en dessous'],['Le matin, haleine comprise','Le soir, fatigue comprise'],['Des préliminaires de deux heures','Zéro préliminaire'],['Te faire larguer par message','Te faire larguer au restaurant, devant tout le monde'],['Être en couple avec un jaloux','Être en couple avec quelqu’un qui s’en fiche'],['Avoir l’accent de ta grand-mère au lit','Avoir le rire de ton oncle au lit'],['Coucher avec un clown maquillé','Coucher avec un mime, sans un bruit'],['Une sextape qui fuite, mais tu es superbe','Une photo de toi aux toilettes qui fuite'],['Te baigner à poil devant tes amis','Aller en réunion sans pantalon'],['Payer pour coucher','Être payé pour coucher'],['Ton ex au mariage','Ton ex comme patron'],['Une langue de chat','Des mains de pirate'],['Lécher de la chantilly sur l’autre','Lécher du Nutella sur l’autre'],['Un massage qui dérape','Une engueulade qui dérape'],['Être irrésistible, mais seulement pour les plus de 70 ans','N’attirer que tes collègues'],['Draguer en alexandrins','Draguer en criant'],['Faire l’amour en chaussettes','Faire l’amour en doudoune'],['Que ton chien regarde','Que ta grand-mère appelle'],['Un baiser de dix minutes','Une nuit de dix minutes'],['Tromper et l’avouer','Être trompé sans le savoir'],['Dormir nu chez tes beaux-parents','Croiser tes beaux-parents nus'],['Action, avec la personne à côté de toi','Vérité, avec la personne à côté de toi'],['Un partenaire qui rit pendant','Un partenaire qui pleure après'],['Faire l’amour avec la télé allumée','Faire l’amour avec la fenêtre ouverte'],['Que ton ex écrive un livre sur toi','Que ton ex en fasse un podcast'],['Un crush sur ton patron','Un crush sur ton dentiste'],['Un string en laine','Un caleçon en jean'],['Être nul au lit, mais persuadé du contraire','Être génial au lit, mais complexé'],['Embrasser ton meilleur pote','Voir ton meilleur pote embrasser ton ex'],['Un an de missionnaire','Un an sans jamais refaire deux fois la même chose'],['Un premier rencard aux urgences','Un premier rencard chez tes parents'],['Ta liste d’ex affichée dans le métro','Tes notes au lit affichées dans le métro'],['Que ça se finisse par un fou rire','Que ça se finisse par une crampe'],['Un amant qui te corrige l’orthographe','Un amant qui parle de lui à la troisième personne'],['Une nuit avec toi-même à 20 ans','Une nuit avec toi-même à 60 ans'],['Sexe sans baisers','Baisers sans sexe'],['Un sexto lu par ton GPS','Un sexto lu par ta grand-mère'],['Sur une machine à laver','Dans une cabine d’essayage'],['Que l’autre garde ses chaussettes','Que l’autre garde son casque de vélo'],['Dire « merci » juste après','Dire « suivant » juste après'],['Le petit coup rapide du matin','La grande séance du dimanche'],['Une panne le premier soir','Un ronflement dès la première minute'],['Un rencard qui parle de son ex','Un rencard qui appelle son ex'],['Te réveiller à côté de ton boss','Te réveiller à côté de ton prof de maths'],['Un suçon le jour de ton mariage','Un suçon le jour d’un enterrement'],['Savoir exactement ce que l’autre a fait avec ses ex','Que l’autre sache exactement ce que tu as fait'],['Un jeu de rôle pompier','Un jeu de rôle contrôleur de train'],['Être surpris par le facteur','Être surpris par toute l’équipe de foot'],['Plus jamais de fellation ni de cunni','Plus jamais de massage'],['Glisser sous la douche pendant','Casser le lit pendant'],['Un partenaire qui miaule','Un partenaire qui commente comme au foot'],['Une amitié gâchée par une nuit','Une nuit ratée par amitié'],['Faire ça sous la tente, à côté de tes potes','Faire ça à l’hôtel, murs en carton'],['Une odeur de fromage au lit','Des miettes de biscotte au lit'],['Draguer avec un épinard entre les dents','Draguer avec la braguette ouverte'],['Envoyer « je t’aime » à ton banquier','Envoyer « t’es nu ? » à ton oncle'],['Un tatouage du prénom de ton ex','Un tatouage du visage de ton ex'],['Que l’autre note chaque fois sur 10','Que l’autre ne dise jamais rien'],['Un club échangiste avec tes voisins','Une plage naturiste avec tes collègues'],['Être irrésistible une heure par jour','Être plutôt mignon toute l’année'],['Ne plus jamais dormir seul','Ne plus jamais dormir à deux'],['Tout essayer une fois','Faire une seule chose, mais parfaitement']];
 G.qui={
   niv:true,hot:false,
   n:'Qui de nous deux ?',d:'Dix questions, un coupable',c:'#ffc0e0',coop:10,
@@ -777,19 +797,22 @@ G.qui={
 };
 
 /* ---------- 8. dessin ---------- */
-const MOTS=['un pigeon musclé','une raclette','un prout','un cochon en avion','une girafe enrhumée','un string','un poisson à vélo','un hôtelier fâché','un zombie en tongs','une licorne qui vomit','un coup de soleil','un radis triste','une baleine en tutu','les toilettes de l’avion','un escargot de course','un chat coincé dans un arbre','un croissant de lune','un bonhomme de neige qui fond','une moustache géante','un hot-dog','un chien-saucisse','un crocodile chez le dentiste','un cactus qui fait un câlin','une pizza volante','un fantôme aux toilettes','un mouton chez le coiffeur','un kebab','un bébé énorme','un extraterrestre en vacances','une vache sur la Lune','un caca qui sourit','un parachute','un pirate myope','une poule qui pond','un volcan','un robot amoureux','un bouton sur le nez','un igloo','une chaussette trouée','un pingouin en costume','un requin dans une piscine','un nudiste','un barbecue','une tour Eiffel penchée','un hérisson et un ballon','un vampire végétarien','une araignée à talons','un œuf au plat','un gâteau d’anniversaire','un voisin qui ronfle','une valise trop pleine','un dinosaure aux petits bras','un camping sous la pluie','une sirène à l’envers','un tatouage raté','un selfie','un éléphant sur une balançoire','une brosse à dents','un épouvantail','un sumo au ski','une banane qui glisse sur une peau de banane','un facteur et un chien','un rot','un slip kangourou'];
+const MOTS=['un pigeon musclé','une raclette','un prout','un cochon en avion','une girafe enrhumée','un string','un poisson à vélo','un hôtelier fâché','un zombie en tongs','une licorne qui vomit','un coup de soleil','un radis triste','une baleine en tutu','les toilettes de l’avion','un escargot de course','un chat coincé dans un arbre','un croissant de lune','un bonhomme de neige qui fond','une moustache géante','un hot-dog','un chien-saucisse','un crocodile chez le dentiste','un cactus qui fait un câlin','une pizza volante','un fantôme aux toilettes','un mouton chez le coiffeur','un kebab','un bébé énorme','un extraterrestre en vacances','une vache sur la Lune','un caca qui sourit','un parachute','un pirate myope','une poule qui pond','un volcan','un robot amoureux','un bouton sur le nez','un igloo','une chaussette trouée','un pingouin en costume','un requin dans une piscine','un nudiste','un barbecue','une tour Eiffel penchée','un hérisson et un ballon','un vampire végétarien','une araignée à talons','un œuf au plat','un gâteau d’anniversaire','un voisin qui ronfle','une valise trop pleine','un dinosaure aux petits bras','un camping sous la pluie','une sirène à l’envers','un tatouage raté','un selfie','un éléphant sur une balançoire','une brosse à dents','un épouvantail','un sumo au ski','une banane qui glisse sur une peau de banane','un facteur et un chien','un rot','un slip kangourou','un croque-monsieur en colère','un lapin karatéka','une mamie en trottinette','un poulpe qui jongle','un avion en papier','un canapé qui vole','un mammouth au salon de thé','un cornichon musclé','une tortue supersonique','un panda DJ','un ours en pyjama','une fourmi haltérophile','un cochon-tirelire','un chef qui rate son omelette','une vache qui bronze','un squelette à la plage','un manchot en doudoune','un singe photographe','un kangourou facteur','une grenouille à couronne','un dragon enrhumé','un loup déguisé en mouton','une fusée en panne','une tartine tombée du mauvais côté','un parapluie retourné par le vent','un chat dans une machine à laver','une chèvre sur un toit','un homme des cavernes au téléphone','une momie qui se déroule','un ninja maladroit','un sapin de Noël triste','un père Noël coincé dans la cheminée','une poubelle pleine','un embouteillage','un feu rouge','une crotte de pigeon','un homme-sandwich','une dent de sagesse','un nez qui coule','un pied dans un plâtre','un ventre plein de frites','une moufle perdue','un trou dans le slip','un gros orteil','des jumeaux','un géant et un nain','une dame à grand chapeau','un coiffeur fou','une trompette qui pleure','un piano à queue de cheval','une guitare électrique','un micro-ondes qui explose','un réveil qu’on écrase','une ampoule qui a une idée','un aspirateur qui avale un chat','un grille-pain hanté','une clé USB','un ascenseur bloqué','un château de sable','un château fort','un sous-marin jaune','une montgolfière','un tracteur rose','un vélo à trois roues','une planche de surf','un requin végétarien','une méduse','un crabe qui pince une fesse','un phare','une île déserte','un trésor','une bouteille à la mer','un pirate au distributeur','un arc-en-ciel','un éclair au chocolat','une tornade','un orage','un tremblement de terre','la fin du monde','une planète','une soucoupe volante qui vole une vache','un astronaute qui a envie de faire pipi','un ver de terre','une chenille à lunettes','une araignée au plafond','un moustique qui a trop bu','un papillon catcheur','une ruche','un épi de maïs','une pastèque','un ananas à lunettes de soleil','une fondue','un sushi','une part de camembert','un spaghetti infini','un œuf qui court','une saucisse au soleil','une glace qui fond','une choucroute','un gâteau raté','une bouteille de champagne','un verre renversé','un mariage','un divorce','un bisou','un cauchemar','une sieste','une bagarre','un coup de foudre','un mensonge','une surprise','une blague nulle','un labyrinthe','un feu d’artifice','un toboggan','un cirque','un dompteur mangé par son lion','une danseuse étoile de 120 kilos','un gardien de but endormi','un marathon','un saut à l’élastique','une partie de pétanque','un match nul','un yoga raté','un douanier soupçonneux','une hôtesse de l’air','un bébé qui hurle dans l’avion','le siège du milieu','une file d’attente','un passeport avec une photo ratée'];
+const MOTSH=['un string','un caleçon à cœurs','une plage naturiste','un strip-teaseur fatigué','une paire de fesses','un soutien-gorge géant','des menottes en fourrure','un amant dans le placard','un lit cassé','un préservatif','un baiser baveux','un suçon','une pole dance ratée','un bain à deux trop petit','un sexto','un test de grossesse','un râteau','une gueule de bois','un massage aux huiles','le septième ciel','une nuit torride','un coup d’un soir qui s’enfuit','un voisin qui tape au mur','la walk of shame','un calendrier de pompiers','un pompier sans pompe','un cow-boy en string','une infirmière sexy','un club échangiste','une fessée','un plan à trois','un slip volant','une douche à deux','un orgasme','un lapin en chaleur','deux chiens très amoureux','un spermatozoïde perdu','une banane suggestive','un concombre suggestif','deux melons','une braguette ouverte','un pantalon qui craque','un nudiste au barbecue','un nudiste en hiver','un tatouage sur les fesses','une panne au lit','un ex qui revient','un rencard catastrophique','un baiser avec des appareils dentaires','une langue','un vibromasseur','un téton','un sex-shop','un film coquin','une culotte de grand-mère','le Kamasutra','une position impossible','un strip-poker','un caleçon mouillé','un crush','une demande en mariage aux toilettes','un sugar daddy','une levrette','un aphrodisiaque','un vieux beau','un petit coup vite fait','un string de bain','un jacuzzi suspect','une cougar','un lit à eau percé'];
 const ENC=['#1d1b2e','#e02f3f','#2463eb','#23a455'];
 G.dessin={
+  niv:true,hot:false,
   n:'Dessine, on sait jamais',d:'Picasso n’a qu’à bien se tenir',c:'#a9ecd9',coop:6,
   help:'L’un dessine un mot débile, l’autre devine à voix haute.\nPas de lettres, pas de mimes, pas de bruitages.\n6 dessins, 60 secondes chacun, vous jouez en équipe.',
   start(){this.i=0;this.dep=this.dep===0?1:0;this.next()},
-  next(){this.i++;this.j=(this.dep+this.i-1)%2;this.mot=MOTS[draw1('mot',MOTS.length)];this.ph='mot';this.vu=false;this.pk=null;this.s=[];this.gr=.4;this.t=60;this.enc=0},
+  next(){this.i++;this.j=(this.dep+this.i-1)%2;this.mot=this.tire();this.ph='mot';this.vu=false;this.pk=null;this.s=[];this.gr=.4;this.t=60;this.enc=0},
+  tire(){return this.hot?MOTSH[draw1('moth',MOTSH.length)]:MOTS[draw1('mot',MOTS.length)]},
   geo(){const l=land(),S=l?Math.min(H-16,W-206):Math.min(W-20,H-200);return{S,w:S,a:W/2-S/2,b:l?(H-S)/2:58}},
   down(p,a,b,f){
     if(this.gr>0)return;const h=hit(a,b);
     if(this.ph==='mot'){
       if(h==='voir'){this.pk=f.id;this.vu=true}
-      else if(h==='autre'){this.mot=MOTS[draw1('mot',MOTS.length)];this.vu=false}
+      else if(h==='autre'){this.mot=this.tire();this.vu=false}
       else if(h==='go'&&this.vu){this.ph='dess';this.pk=null;good()}
     }else if(this.ph==='dess'){
       if(h==='trouve'){pts[0]++;bar();good();this.fin(true)}
@@ -814,7 +837,7 @@ G.dessin={
   draw(){
     const J=NOM[this.j],D=NOM[1-this.j],pk=this.pk!==null&&fing.has(this.pk),l=land();fd('motif','#fff1d2');x.globalAlpha=.35;rect(0,0,W,H,COL[this.j]);x.globalAlpha=1;
     if(this.ph==='mot'){
-      const w=l?520:W-30,Y=l?135:H*.34,h=l?130:170,B=Y+h/2;pill(this.j,J+' dessine ('+this.i+' / 6)');carte(w,Y,h,pk?'#ffe45c':'#fff');
+      const w=l?520:W-30,Y=l?135:H*.34,h=l?130:170,B=Y+h/2;pill(this.j,(this.hot?'HARD · ':'')+J+' dessine ('+this.i+' / 6)');carte(w,Y,h,pk?'#ffe45c':'#fff');
       if(pk)para(this.mot,W/2,Y,l?36:33,w-40);else{tet(1-this.j,l?W/2-w/2+78:W/2,l?Y+6:Y-22,l?92:84,{m:'zip'});para(D+', regarde ailleurs !',l?W/2+50:W/2,l?Y:Y+56,l?28:23,l?w-190:w-20,COL[1-this.j])}
       btn('voir',W/2,B+44,w,68,pk?'Relâche pour cacher':'Garde appuyé pour voir','#ffc93c',INK,l?25:23);
       btn('autre',W/2-w/4-4,B+122,w/2-8,64,'Autre mot','#fff',INK,22);
@@ -1048,7 +1071,7 @@ G.intrus={
   help:'Chacun sa grille, avec un seul intrus dans chacune.\nTouche le tien avant l’autre.\nUne erreur et ta grille se bloque un instant. Premier à 5.',
   start(){this.last=-1;this.man()},
   man(){let k;do k=pick(KANI);while(k===this.last);this.last=k;const q=['ani/'+k,'ani/'+k+'/'+pick(VARI)];q.forEach(image);this.q=Math.random()<.5?q:[q[1],q[0]];this.i=[0,1].map(()=>Math.random()*20|0);this.bl=[0,0];this.fin=0;this.w=null;this.t=0},
-  geo(p){const c=Math.min((W/2-34)/5,(H-30)/4);return{c,a:W/4+(p?W/2:0)-c*2.5,b:H/2-c*2}},
+  geo(p){if(NET){const c=Math.min((W-260)/5,(H-30)/4);return{c,a:W/2-c*2.5,b:H/2-c*2}}const c=Math.min((W/2-34)/5,(H-30)/4);return{c,a:W/4+(p?W/2:0)-c*2.5,b:H/2-c*2}},
   down(p,a,b){
     if(this.fin>0||this.bl[p]>0)return;const g=this.geo(p),c=Math.floor((a-g.a)/g.c),r=Math.floor((b-g.b)/g.c);if(c<0||c>4||r<0||r>3)return;
     if(r*5+c!==this.i[p]){this.bl[p]=1.2;bad();return}
@@ -1057,15 +1080,17 @@ G.intrus={
   },
   update(dt){this.t+=dt;this.bl=this.bl.map(b=>b-dt);if(this.fin>0){this.fin-=dt;if(this.fin<=0)this.man()}},
   draw(){
-    fd('duo','#ff9d96');
+    fd('duo','#ff9d96');const mi=p=>NET?W/2:p?W*.75:W*.25;
     for(const p of[0,1]){
-      if(this.w===p){x.globalAlpha=.5;rect(p?W/2:0,0,W/2,H,'#ffe45c');x.globalAlpha=1}const g=this.geo(p);
+      if(NET)tet(p,p?W-64:64,H*.42,104,{m:this.w!==null?(this.w===p?'rire':'triste'):this.bl[p]>0?'ko':'',r:bat(3,.03,p)});
+      if(NET&&lui(p)){if(this.bl[p]>0&&this.w===null)txt('RATÉ !',p?W-64:64,H*.64,26);continue}
+      if(this.w===p&&!NET){x.globalAlpha=.5;rect(p?W/2:0,0,W/2,H,'#ffe45c');x.globalAlpha=1}const g=this.geo(p);
       rect(g.a-9,g.b-5,g.c*5+18,g.c*4+18,INK,22);rect(g.a-5,g.b-5,g.c*5+10,g.c*4+10,'#fff6e4',18);
-      if(state==='count'){tet(p,p?W*.75:W*.25,H/2,170,{m:'dents'});continue}
+      if(state==='count'){tet(p,mi(p),H/2,170,{m:'dents'});continue}
       for(let i=0;i<20;i++){const X=g.a+(i%5+.5)*g.c,Y=g.b+((i/5|0)+.5)*g.c,o=i===this.i[p];if(o&&this.fin>0)disc(X,Y,g.c*.47,'#ffe45c',COL[p],4);sp(this.q[o?1:0],X,Y+3,g.c*(o&&this.fin>0?.82:.74),{r:o&&this.fin>0?bat(12,.15):0})}
-      if(this.bl[p]>0){rect(g.a-5,g.b-5,g.c*5+10,g.c*4+10,'#2b1b3fd0',18);tet(p,p?W*.75:W*.25,H*.42,130,{m:'ko'});txt('RATÉ !',p?W*.75:W*.25,H*.74,44)}
+      if(this.bl[p]>0){rect(g.a-5,g.b-5,g.c*5+10,g.c*4+10,'#2b1b3fd0',18);tet(p,mi(p),H*.42,130,{m:'ko'});txt('RATÉ !',mi(p),H*.74,44)}
     }
-    rect(W/2-3,0,6,H,INK);
+    if(!NET)rect(W/2-3,0,6,H,INK);
   }
 };
 
@@ -1156,7 +1181,7 @@ G.frite={
 };
 
 /* ---------- 18. tu préfères ---------- */
-const PREF=[['Parler uniquement en chantant','Marcher uniquement en moonwalk'],['Avoir des doigts en saucisse','Avoir des dents en fromage'],['Sentir le poisson pour toujours','Que tout sente le poisson pour toujours'],['Un vol de 20 h à côté d’un bébé','Un vol de 20 h à côté d’un ronfleur'],['Ne plus jamais manger de fromage','Ne plus jamais manger de chocolat'],['Éternuer des paillettes','Transpirer de la mayonnaise'],['Combattre une oie géante','Combattre cent petites oies'],['Perdre ton téléphone','Que ta mère lise tous tes messages'],['Vivre sans musique','Vivre sans films ni séries'],['Un an sans douche chaude','Un an sans dessert'],['Avoir un klaxon à la place du rire','Avoir un pet à la place du bonjour'],['Lire dans les pensées','Être invisible'],['Dormir dans un igloo','Dormir dans un sauna'],['Manger une chaussette propre','Lécher une rampe de métro'],['Être toujours 1 h en avance','Être toujours 20 min en retard'],['Porter un costume de homard un mois','Porter des palmes un an'],['Parler aux animaux','Parler toutes les langues'],['Une semaine sans téléphone','Un mois sans voir d’amis'],['Avoir un seul sourcil','Avoir trois narines'],['Faire du camping sous la pluie','Faire la queue à la préfecture'],['Remonter dans le temps','Voir le futur'],['Chanter devant 10 000 personnes','Sauter en parachute'],['Avoir une queue de singe','Avoir des oreilles de lapin'],['Manger épicé à chaque repas','Manger froid à chaque repas'],['Ta tête sur tous les billets','Ta voix dans tous les GPS'],['Vivre au bord de la mer','Vivre à la montagne'],['Un domestique robot','Un dragon miniature'],['Avoir toujours envie de faire pipi','Avoir toujours un cheveu dans la bouche'],['Être riche et ridicule','Être fauché et stylé'],['Un voyage surprise ce soir','Un canapé et une pizza ce soir'],['Gagner tous les débats','Gagner tous les jeux de société'],['Avoir des spaghettis pour cheveux','Avoir du gravier dans les chaussures'],['Aller dans l’espace','Aller au fond de l’océan'],['Ne plus jamais avoir la gueule de bois','Ne plus jamais faire la vaisselle'],['Danser à chaque feu rouge','Applaudir à chaque phrase'],['Un tatouage de ta belle-mère','Une coupe mulet à vie']];
+const PREF=[['Parler uniquement en chantant','Marcher uniquement en moonwalk'],['Avoir des doigts en saucisse','Avoir des dents en fromage'],['Sentir le poisson pour toujours','Que tout sente le poisson pour toujours'],['Un vol de 20 h à côté d’un bébé','Un vol de 20 h à côté d’un ronfleur'],['Ne plus jamais manger de fromage','Ne plus jamais manger de chocolat'],['Éternuer des paillettes','Transpirer de la mayonnaise'],['Combattre une oie géante','Combattre cent petites oies'],['Perdre ton téléphone','Que ta mère lise tous tes messages'],['Vivre sans musique','Vivre sans films ni séries'],['Un an sans douche chaude','Un an sans dessert'],['Avoir un klaxon à la place du rire','Avoir un pet à la place du bonjour'],['Lire dans les pensées','Être invisible'],['Dormir dans un igloo','Dormir dans un sauna'],['Manger une chaussette propre','Lécher une rampe de métro'],['Être toujours 1 h en avance','Être toujours 20 min en retard'],['Porter un costume de homard un mois','Porter des palmes un an'],['Parler aux animaux','Parler toutes les langues'],['Une semaine sans téléphone','Un mois sans voir d’amis'],['Avoir un seul sourcil','Avoir trois narines'],['Faire du camping sous la pluie','Faire la queue à la préfecture'],['Remonter dans le temps','Voir le futur'],['Chanter devant 10 000 personnes','Sauter en parachute'],['Avoir une queue de singe','Avoir des oreilles de lapin'],['Manger épicé à chaque repas','Manger froid à chaque repas'],['Ta tête sur tous les billets','Ta voix dans tous les GPS'],['Vivre au bord de la mer','Vivre à la montagne'],['Un domestique robot','Un dragon miniature'],['Avoir toujours envie de faire pipi','Avoir toujours un cheveu dans la bouche'],['Être riche et ridicule','Être fauché et stylé'],['Un voyage surprise ce soir','Un canapé et une pizza ce soir'],['Gagner tous les débats','Gagner tous les jeux de société'],['Avoir des spaghettis pour cheveux','Avoir du gravier dans les chaussures'],['Aller dans l’espace','Aller au fond de l’océan'],['Ne plus jamais avoir la gueule de bois','Ne plus jamais faire la vaisselle'],['Danser à chaque feu rouge','Applaudir à chaque phrase'],['Un tatouage de ta belle-mère','Une coupe mulet à vie'],['Ne manger que du mou','Ne manger que du croquant'],['Avoir des mains à la place des pieds','Avoir des pieds à la place des mains'],['Rire à tous les enterrements','Pleurer à tous les anniversaires'],['Vivre dans un château hanté','Vivre dans un studio au-dessus d’une boîte de nuit'],['Avoir un sosie célèbre','Avoir un sosie en prison'],['Marcher sur un Lego chaque matin','Te cogner le petit orteil chaque soir'],['Savoir voler, mais à 5 km/h','Être invisible, mais tout nu'],['Ne parler qu’en rimes','Ne parler qu’en chuchotant'],['Un repas avec ton idole, muette','Un repas avec ton pire prof, bavard'],['Un éléphant de la taille d’un chat','Un chat de la taille d’un éléphant'],['Que tes cheveux poussent d’un mètre par jour','Que tes ongles poussent d’un mètre par mois'],['Boire ton café à la paille par le nez','Manger ta soupe à la fourchette'],['Dormir debout','Manger couché'],['Un frigo toujours plein','Un compte en banque toujours à 500 euros'],['Être le pire joueur de la meilleure équipe','Être le meilleur joueur de la pire équipe'],['Ne plus jamais faire la queue','Ne plus jamais chercher une place de parking'],['Une odeur de frites permanente','Une odeur de chien mouillé le lundi'],['Avoir un thème musical quand tu entres quelque part','Avoir des rires enregistrés quand tu parles'],['Repasser le bac demain','Repasser le permis demain'],['Un an chez tes parents','Un an chez tes beaux-parents'],['Avoir trois bras','Avoir trois jambes'],['Oublier tous les prénoms','Oublier tous les visages'],['Un pigeon qui te suit partout','Une mouche qui te suit partout'],['Être célèbre pour une bêtise','Être génial et inconnu'],['Des vacances dans une ferme','Des vacances en croisière avec 4 000 retraités'],['Porter des moufles toute l’année','Porter un casque de moto toute l’année'],['Tout savoir sur les escargots','Ne rien savoir, mais avec assurance'],['Avoir la voix de Donald','Avoir la démarche de Donald'],['Trouver 10 euros chaque jour','Trouver 5 000 euros une fois par an'],['Une raclette en plein mois d’août','Une glace dehors en plein mois de janvier'],['Perdre tes clés chaque semaine','Perdre ta carte bleue chaque année'],['Être coincé dans un ascenseur avec un mime','Être coincé dans un ascenseur avec un DJ'],['Ne plus jamais utiliser d’emojis','Ne plus écrire qu’en emojis'],['Connaître la date de ta mort','Connaître la cause de ta mort'],['Un lit dans une piscine de boules','Un bureau dans un château gonflable'],['Manger la même chose chaque jour','Ne jamais manger deux fois la même chose'],['Des dents bleues','Des oreilles vertes'],['Rater ton avion','Attraper l’avion, mais sans ta valise'],['Être allergique au soleil','Être allergique au pain'],['Une journée dans la peau de ton chien','Une journée dans la peau de ton patron'],['Un lama dans ton salon','Une chorale dans ta salle de bains'],['Éternuer très fort dans les bibliothèques','Avoir le hoquet dans tous tes entretiens'],['Vivre au Moyen Âge','Vivre dans mille ans'],['Avoir toujours chaud','Avoir toujours froid'],['Ne plus jamais avoir de batterie','Ne plus jamais avoir de réseau'],['Une moustache dessinée au feutre pendant un mois','Les sourcils rasés pendant un mois'],['Savoir tout réparer','Savoir tout cuisiner'],['Un parapluie troué','Des chaussettes toujours humides'],['Faire la bise à tout le wagon','Chanter la Marseillaise dans le wagon'],['Être minuscule une heure par jour','Être géant une heure par jour']];
 G.pref={
   niv:true,hot:false,
   n:'Tu préfères…',d:'Connais-tu ton voisin ?',c:'#9fdcf5',
@@ -1374,7 +1399,7 @@ G.code={
 };
 
 /* ---------- 22. pendu ---------- */
-const PMOTS=['CROISSANT','PARACHUTE','MOUSTACHE','TURBULENCES','PANTOUFLE','SAUCISSON','TROMPETTE','HOQUET','PYJAMA','BIGOUDI','CORNICHON','TRAMPOLINE','ESCARGOT','BROUETTE','RATATOUILLE','CHOUCROUTE','PASTEQUE','KANGOUROU','RONFLEMENT','CARAMBOLAGE','PERRUQUE','AQUARIUM','CHAUSSETTE','WAGON','YAOURT','ZIGZAG','TOBOGGAN','CACAHUETE','PAPILLON','SOMBRERO'];
+const PMOTS=['CROISSANT','PARACHUTE','MOUSTACHE','TURBULENCES','PANTOUFLE','SAUCISSON','TROMPETTE','HOQUET','PYJAMA','BIGOUDI','CORNICHON','TRAMPOLINE','ESCARGOT','BROUETTE','RATATOUILLE','CHOUCROUTE','PASTEQUE','KANGOUROU','RONFLEMENT','CARAMBOLAGE','PERRUQUE','AQUARIUM','CHAUSSETTE','WAGON','YAOURT','ZIGZAG','TOBOGGAN','CACAHUETE','PAPILLON','SOMBRERO','ACCORDEON','ASPIRATEUR','AUBERGINE','BABOUCHE','BALCON','BANANE','BIBERON','BISCOTTE','BOUDIN','BOUGIE','CAMEMBERT','CAMPING','CARAPACE','CERF-VOLANT','CHAMALLOW','CHAMEAU','CHATOUILLE','CHAUVE-SOURIS','CHEWING-GUM','CLAVICULE','COCHONNET','CONFETTI','CORNEMUSE','COURGETTE','CREVETTE','CROCODILE','DENTIFRICE','DINOSAURE','ECHARPE','EPOUVANTAIL','FLAMANT-ROSE','FROMAGE','GALIPETTE','GIROUETTE','GRENOUILLE','GUIMAUVE','HAMSTER','HIPPOPOTAME','IGLOO','JACUZZI','JONQUILLE','KARAOKE','KLAXON','LIBELLULE','LIMONADE','MAMMOUTH','MARMOTTE','MAYONNAISE','MERINGUE','MOUSTIQUE','NOMBRIL','NOUGAT','ORNITHORYNQUE','PAMPLEMOUSSE','PARAPLUIE','PATAUGEOIRE','PISTACHE','POPCORN','QUICHE','RACLETTE','ROBINET','SARDINE','SCARABEE','SERPILLIERE','SPAGHETTI','TARTIFLETTE','TIRE-BOUCHON','TROTTINETTE','TURBAN','VENTRILOQUE','VUVUZELA','XYLOPHONE'];
 const AZ=['AZERTYUIOP','QSDFGHJKLM','WXCVBN'];
 G.pendu={
   n:'Le pendu volant',d:'Sept ballons, un mot',c:'#c9b6ff',sec:true,
@@ -1457,14 +1482,14 @@ G.demine={
 /* ---------- 24. mime ou devine : téléphone sur le front ---------- */
 const FRONT=[
   {n:'Décris',s:'Tout est permis, sauf dire le mot.',
-   m:['Un parachute','Une raclette','Un moustique','La tour Eiffel','Un chewing-gum','Une belle-mère','Le Père Noël','Un aspirateur','Un kebab','Une hôtesse de l’air','Un cactus','La gueule de bois','Un karaoké','Un tatouage raté','Un vampire','Une trottinette','Un sumo','Un croissant','Un zombie','La tondeuse','Une licorne','Un selfie','Un pingouin','Un dentiste','La pétanque','Un brocoli','Un fantôme','Un jacuzzi','Un barbecue','Une moustache','Un volcan','Un clown','Une éponge','Un notaire','Un tractopelle','La sieste','Un hérisson','Un camping-car','Un escalator','Une perruque','Un pirate','Un micro-ondes','Un coup de soleil','Un sous-marin','La choucroute','Un astronaute','Un paillasson','Un bébé','Un embouteillage','Le wifi','Un radar','Une crevette','Un coiffeur','Une valise perdue','Un ronfleur','Un parapluie','Un magicien','La Joconde','Un tire-bouchon','Un poney'],
-   h:['Un plan à trois','Une gueule de bois','Un strip-tease','Un râteau','Un string','Un suçon','Un préservatif','Des menottes','Un coup d’un soir','Une plage naturiste','Un ex toxique','Un sexto','Un nude','Un club libertin','Une levrette','Un crush','La walk of shame','Un soutien-gorge','Un aphrodisiaque','Le point G','Un gigolo','Une panne au lit','Un massage coquin','Un sex-shop','Un quickie','La friendzone','Un test de grossesse','Un orgasme simulé','Un calendrier de pompiers','Un amant dans le placard','Un sugar daddy','Une pipe','Un slip troué','La ceinture de chasteté','Une douche à deux','Un lit qui grince','Le Kamasutra','Un pole dance','Un date catastrophe','Une nuit torride']},
+   m:['Un parachute','Une raclette','Un moustique','La tour Eiffel','Un chewing-gum','Une belle-mère','Le Père Noël','Un aspirateur','Un kebab','Une hôtesse de l’air','Un cactus','La gueule de bois','Un karaoké','Un tatouage raté','Un vampire','Une trottinette','Un sumo','Un croissant','Un zombie','La tondeuse','Une licorne','Un selfie','Un pingouin','Un dentiste','La pétanque','Un brocoli','Un fantôme','Un jacuzzi','Un barbecue','Une moustache','Un volcan','Un clown','Une éponge','Un notaire','Un tractopelle','La sieste','Un hérisson','Un camping-car','Un escalator','Une perruque','Un pirate','Un micro-ondes','Un coup de soleil','Un sous-marin','La choucroute','Un astronaute','Un paillasson','Un bébé','Un embouteillage','Le wifi','Un radar','Une crevette','Un coiffeur','Une valise perdue','Un ronfleur','Un parapluie','Un magicien','La Joconde','Un tire-bouchon','Un poney','Une cornemuse','Un embouteillage de caddies','Le beurre salé','Un poisson rouge','Un lave-vaisselle','La tour de Pise','Un GPS','Un canard en plastique','Un bonnet de bain','La machine à café','Un coloc','Une limace','Un parcmètre','Un radiateur','Une chaise longue','Un tapis roulant','Une boule à facettes','Un feu de camp','Un baby-foot','Un déménagement','Le camembert','Un détecteur de fumée','Un porte-clés','Un pull de Noël','Un ascenseur','Un ventilateur','Un trampoline','Un cochon d’Inde','Une fermeture éclair','Un moulin à vent','La douane','Un hamac','Une tronçonneuse','Un épouvantail','Le chocolat chaud','Un bol breton','Un bouchon d’oreille','Un cure-dent','Une cabine d’essayage','Un croque-monsieur','Un contrôleur','Le rond-point','Un nain de jardin','Un château gonflable','La fève de la galette','Un igloo','Un tuba','Une boule de neige','Une machine à sous','Un costume de mariage','La carte Vitale','Un distributeur','Un pont-levis','Le papier toilette','Une pince à linge','Un paquet de chips','La salle d’attente','Un poulpe','Une piñata','Un tapis volant','Une grand-mère','Un vide-grenier','Une panne d’essence','Le petit orteil','Une fondue','Un sosie','Un poisson d’avril','Une queue de cheval','Un mot de passe','Un tampon encreur'],
+   h:['Un plan à trois','Une gueule de bois','Un strip-tease','Un râteau','Un string','Un suçon','Un préservatif','Des menottes','Un coup d’un soir','Une plage naturiste','Un ex toxique','Un sexto','Un nude','Un club libertin','Une levrette','Un crush','La walk of shame','Un soutien-gorge','Un aphrodisiaque','Le point G','Un gigolo','Une panne au lit','Un massage coquin','Un sex-shop','Un quickie','La friendzone','Un test de grossesse','Un orgasme simulé','Un calendrier de pompiers','Un amant dans le placard','Un sugar daddy','Une pipe','Un slip troué','La ceinture de chasteté','Une douche à deux','Un lit qui grince','Le Kamasutra','Un pole dance','Un date catastrophe','Une nuit torride','Un lubrifiant','Une capote percée','Un string léopard','Un club de strip-tease','Une main aux fesses','Un plan cul','Le septième ciel','Un body en dentelle','Une huile de massage','Un porte-jarretelles','Un jeu de rôle coquin','Un tue-l’amour','Un lit à baldaquin','Un sauna','Une fessée','Un chippendale','Une cougar','Un vieux beau','Un appel en pleine nuit','Une sextape','Un baiser volé','Un jacuzzi suspect','Un rencard annulé','Le mot de sécurité','Un préliminaire','Une allumeuse','Un ex qui rappelle','Un faux numéro','Un caleçon de rechange','La capote de secours','Une nuit blanche','Un bain moussant','Un voisin voyeur','Un aveu gênant','Une demi-molle']},
   {n:'Mime',s:'Pas un mot, pas un bruit. Que des gestes.',
-   m:['Un gorille','Faire du ski','Changer une couche','Un robot','Se brosser les dents','Un chef d’orchestre','Marcher sur un Lego','Un boxeur','Traire une vache','Un DJ','Passer l’aspirateur','Un bébé qui pleure','Conduire un bus','Un flamant rose','Manger des spaghettis','Un haltérophile','Pêcher un gros poisson','Avoir le mal de l’air','Un chirurgien','Tricoter','Une danseuse étoile','Se raser','Un cow-boy','Porter un canapé','Une girafe','Jouer du violon','Un surfeur','Avoir envie de faire pipi','Un ninja','Pelotonner un chat','Un guichetier endormi','Éplucher un oignon','Une statue','Un T-rex','Mettre un jean trop petit','Un arbitre','Boire une soupe trop chaude','Un vigile','Une poule','Chercher ses clés','Un serveur débordé','Faire un selfie','Un crabe','Se faire masser','Un escargot','Allumer un feu','Un sumo','Un kangourou','Sortir d’une piscine froide','Un karatéka'],
-   h:['Enlever un soutien-gorge','Un strip-tease','Mettre un préservatif','Embrasser avec trop de langue','Marcher après une nuit torride','Se faire surprendre au lit','Un chippendale','Draguer au bar','Enfiler un string','Se faire attacher','Un massage qui dérape','Une danse très collée','Sortir d’un lit en douce','Prendre un nude','Se rhabiller en vitesse','Simuler','Une pole danseuse','Prendre un râteau','Chercher sa culotte','Un suçon à cacher','Fesser quelqu’un','Un tantrique débutant','Envoyer un sexto en réunion','Être nu et avoir froid','Un acteur de film X']},
+   m:['Un gorille','Faire du ski','Changer une couche','Un robot','Se brosser les dents','Un chef d’orchestre','Marcher sur un Lego','Un boxeur','Traire une vache','Un DJ','Passer l’aspirateur','Un bébé qui pleure','Conduire un bus','Un flamant rose','Manger des spaghettis','Un haltérophile','Pêcher un gros poisson','Avoir le mal de l’air','Un chirurgien','Tricoter','Une danseuse étoile','Se raser','Un cow-boy','Porter un canapé','Une girafe','Jouer du violon','Un surfeur','Avoir envie de faire pipi','Un ninja','Pelotonner un chat','Un guichetier endormi','Éplucher un oignon','Une statue','Un T-rex','Mettre un jean trop petit','Un arbitre','Boire une soupe trop chaude','Un vigile','Une poule','Chercher ses clés','Un serveur débordé','Faire un selfie','Un crabe','Se faire masser','Un escargot','Allumer un feu','Un sumo','Un kangourou','Sortir d’une piscine froide','Un karatéka','Un pigeon','Changer une roue','Enfiler des collants','Un facteur poursuivi par un chien','Faire une crêpe','Un pingouin','Attraper une mouche','Se couper les ongles de pied','Un hypnotiseur','Un paparazzi','Tondre la pelouse','Ouvrir un bocal','Un matador','Une autruche','Un coiffeur','Un passager coincé au milieu','Repasser une chemise','Un maître-nageur','Une otarie','Mettre des lentilles','Monter une tente','Un pianiste','Un plongeur','Sentir une mauvaise odeur','Un dentiste','Faire du cheval','Un bodybuilder','Un funambule','Une mariée','Un lanceur de javelot','Marcher sur du sable brûlant','Rater une marche','Un agent de la circulation','Une machine à laver','Un vieux monsieur à la danse','Faire des bulles','Peindre un plafond','Un mille-pattes','Un hôte de l’air','Danser la macarena','Un batteur de rock','Manger un citron','Une tortue sur le dos','Un catcheur','Garer une voiture trop petite','Un essuie-glace','Un chat qui se lave','Un accouchement','Une porte tambour','Se battre avec un parapluie','Un paresseux','Un coureur au ralenti','Faire un lit','Une guêpe dans la voiture','Un sommelier','Un jardinier','Faire un château de sable','Un mannequin','Un voleur','Un robot de cuisine'],
+   h:['Enlever un soutien-gorge','Un strip-tease','Mettre un préservatif','Embrasser avec trop de langue','Marcher après une nuit torride','Se faire surprendre au lit','Un chippendale','Draguer au bar','Enfiler un string','Se faire attacher','Un massage qui dérape','Une danse très collée','Sortir d’un lit en douce','Prendre un nude','Se rhabiller en vitesse','Simuler','Une pole danseuse','Prendre un râteau','Chercher sa culotte','Un suçon à cacher','Fesser quelqu’un','Un tantrique débutant','Envoyer un sexto en réunion','Être nu et avoir froid','Un acteur de film X','Mettre de l’huile de massage','Une levrette','Un nudiste qui a froid','Chercher un préservatif dans le noir','Retirer un jean moulant','Un baiser raté','Souffler dans l’oreille','Une panne','Faire le mur','Une douche à deux','Un voyeur','Une fermeture éclair coincée','Ouvrir une capote avec les dents','Danser un slow collé','Un strip-poker perdu','Manger une banane avec élégance','Se recoiffer après','Le mur du voisin','Une crampe au mauvais moment','Un lap dance','Jeter ses vêtements','Tomber du lit','Un grand séducteur','Un premier baiser','Un gigolo']},
   {n:'Bruits',s:'Que des bruits. Aucun mot, aucun geste.',
-   m:['Une vache','Un avion qui décolle','Une moto','Un réveil','Une chasse d’eau','Un chat en colère','Une perceuse','Un cheval','Un bébé','Un ronfleur','Une sirène de police','Un moustique','Un train','Une bouteille qui s’ouvre','Un coq','Un klaxon','Un dauphin','Une porte qui grince','Un pet','Une horloge','Un micro-ondes','Un loup','Un mouton','Une trompette','Une mitraillette','Un hélicoptère','Un chien minuscule','Un rot','Le vent','Une photocopieuse','Une grenouille','Un karaté','Un singe','Un feu d’artifice','Une friteuse','Un éternuement','Dark Vador','Un ballon qui se dégonfle','Une machine à café','Un canard'],
-   h:['Un lit qui grince','Un baiser baveux','Une fermeture éclair','Une fessée','Un orgasme simulé','Un voisin bruyant','Un vieux couple au lit','Une claque','Un râle de tennisman','Un ventre qui colle','Un pet sous la couette','Un vibreur','Une bouche pleine','Un film X mal doublé','Un soupir déçu','Un bouchon de champagne','Un elfe excité','Un phoque amoureux','Un sommier fatigué','Un gémissement de déménageur']}];
+   m:['Une vache','Un avion qui décolle','Une moto','Un réveil','Une chasse d’eau','Un chat en colère','Une perceuse','Un cheval','Un bébé','Un ronfleur','Une sirène de police','Un moustique','Un train','Une bouteille qui s’ouvre','Un coq','Un klaxon','Un dauphin','Une porte qui grince','Un pet','Une horloge','Un micro-ondes','Un loup','Un mouton','Une trompette','Une mitraillette','Un hélicoptère','Un chien minuscule','Un rot','Le vent','Une photocopieuse','Une grenouille','Un karaté','Un singe','Un feu d’artifice','Une friteuse','Un éternuement','Dark Vador','Un ballon qui se dégonfle','Une machine à café','Un canard','Un paquet de chips','Un aspirateur','Un pneu qui crève','Une cocotte-minute','Un robinet qui goutte','Un éléphant','Un canard qui rit','Une fusée','Une tondeuse','Un hibou','Un vieux modem','Un téléphone qui vibre','Un ressort','Un baiser','Un lion','Une cloche','Une voiture qui ne démarre pas','Une foule en colère','Un gargarisme','Une mouche','Une scie','Un galop','Une bulle qui éclate','Un sèche-cheveux','Un ventre qui gargouille','Un bébé qui rit','Un ivrogne','Un orage','Un fantôme','Une clochette','Un hoquet','Un dindon','Un serpent','Une cornemuse','Un bouchon qui saute','Un tapis de course','Un phoque','Une machine à laver','Un plongeon','Un opéra'],
+   h:['Un lit qui grince','Un baiser baveux','Une fermeture éclair','Une fessée','Un orgasme simulé','Un voisin bruyant','Un vieux couple au lit','Une claque','Un râle de tennisman','Un ventre qui colle','Un pet sous la couette','Un vibreur','Une bouche pleine','Un film X mal doublé','Un soupir déçu','Un bouchon de champagne','Un elfe excité','Un phoque amoureux','Un sommier fatigué','Un gémissement de déménageur','Une claque sur les fesses','Un baiser dans le cou','Un cri étouffé dans l’oreiller','Une paire de talons dans l’escalier','Un déshabillage pressé','Un « chut » en plein milieu','Un matelas à eau','Un loup qui drague','Un sifflement de chantier','Une culotte qui claque','Un essoufflé après trente secondes','Une ventouse','Une tête de lit contre le mur','Un râteau','Un ronflement juste après','Un faux orgasme au téléphone','Un rire nerveux au lit','Une bouche d’évier','Un gémissement de chat','Un strip-tease à la batterie']}];
 // inclinaison : 1 = écran vers le ciel, -1 = écran vers le sol, 0 = téléphone droit
 let TILT=null,capt=false;
 function capteur(){
@@ -1633,7 +1658,7 @@ G.chariots={
       if(q.ko>0){q.ko-=dt;q.v=Math.max(0,q.v-900*dt);q.ang+=q.v*dt*.03;if(q.ko<=0){q.ang=0;q.der=0}q.d+=q.v*dt*.4;return}
       q.v=held(i)?Math.min(this.VM,q.v+340*dt):Math.max(0,q.v-560*dt);q.d+=q.v*dt;
       const k=this.vir(q.d);if(k>=0&&q.v>this.LIM)q.der+=(q.v/this.LIM-1)*dt*4.6;else q.der=Math.max(0,q.der-dt*2.5);
-      if(q.der>=1){q.ko=1.25;beep(180,.4,'sawtooth',50);const X=W*(i?.75:.25)+this.cx(q.d);bim(pick(['CRAC','OUPS','BING']),X,H*.4);for(let n=0;n<4;n++)this.va.push({x:X,y:H*.5,vx:R(-260,260),vy:R(-330,-60),r:0,vr:R(-9,9),t:1,c:n%4,i})}
+      if(q.der>=1){q.ko=1.25;beep(180,.4,'sawtooth',50);const X=W*(i?.75:.25)+this.cx(q.d);if(!NET)bim(pick(['CRAC','OUPS','BING']),X,H*.4);for(let n=0;n<4;n++)this.va.push({x:X,y:H*.5,vx:R(-260,260),vy:R(-330,-60),r:0,vr:R(-9,9),t:1,c:n%4,i})}
     });
     const a=this.p.findIndex(q=>q.d>=this.fin);if(a<0)return;const w=this.p[0].d>=this.fin&&this.p[1].d>=this.fin?(this.p[0].d>this.p[1].d?0:1):a;
     pts[w]++;bar();good();this.ga=w;this.wait=1.7;this.msg=NOM[w]+' embarque !';if(pts[w]>=2)end(w,pick([NOM[1-w]+' entend son nom au micro. Pour la dernière fois.','Les valises '+de(1-w)+' font un voyage à part.',NOM[1-w]+' a raté la porte, de peu. Comme toujours.']),1200);
@@ -1641,8 +1666,8 @@ G.chariots={
   draw(){
     const Y0=H*.56;
     for(const i of[0,1]){
-      const q=this.p[i],C=W*(i?.75:.25);x.save();x.beginPath();x.rect(i*W/2,0,W/2,H);x.clip();rect(i*W/2,0,W/2,H,['#f3cfd6','#cbd8f5'][i]);
-      const off=q.d%90;for(let k=-1;k<H/90+1;k++)for(let m=0;m<4;m++)if((m+k+Math.floor(q.d/90)*1)%2)rect(i*W/2+m*W/8,H-k*90-90+off-90+90*0,W/8,90,'#ffffff55');
+      if(lui(i))continue;const q=this.p[i],C=NET?W/2:W*(i?.75:.25),A0=NET?0:i*W/2,LG=NET?W:W/2;x.save();x.beginPath();x.rect(A0,0,LG,H);x.clip();rect(A0,0,LG,H,['#f3cfd6','#cbd8f5'][i]);
+      const off=q.d%90;for(let k=-1;k<H/90+1;k++)for(let m=0;m<(NET?8:4);m++)if((m+k+Math.floor(q.d/90)*1)%2)rect(A0+m*W/8,H-k*90-90+off-90+90*0,W/8,90,'#ffffff55');
       const pt=y=>C+this.cx(q.d+(Y0-y)),bord=(w,c)=>{x.fillStyle=c;x.beginPath();for(let y=-10;y<=H+10;y+=12)x.lineTo(pt(y)-w,y);for(let y=H+10;y>=-10;y-=12)x.lineTo(pt(y)+w,y);x.fill()};
       bord(66,INK);bord(61,'#8b93b5');
       // zones rouges, flèches, arrivée
@@ -1651,15 +1676,18 @@ G.chariots={
         const yl=y2+74;rect(pt(yl)-52,yl-15,104,30,'#ffc93c',8);txt('LÂCHE !',pt(yl),yl+1,20,INK)}
       x.strokeStyle='#ffffff99';x.lineWidth=5;for(let k=0;k<9;k++){const d=Math.floor(q.d/70)*70+(k-4)*70,y=Y0-(d-q.d);if(this.vir(d)<0&&this.vir(d+30)<0){x.beginPath();x.moveTo(pt(y),y);x.lineTo(pt(y-26),y-26);x.stroke()}}
       const ya=Y0-(this.fin-q.d);if(ya>-60)for(let a=0;a<8;a++)for(let b=0;b<2;b++)rect(pt(ya)-61+a*15.25,ya-15+b*15,15.3,15,(a+b)%2?INK:'#fff');
+      if(NET)for(let k=Math.floor((q.d-240)/190);k<(q.d+330)/190;k++){const y=Y0-(k*190-q.d),X=C+(k%2?1:-1)*(150+(k*37%50));if(k<0)continue;x.fillStyle='#2b1b3f22';x.beginPath();x.ellipse(X,y+27,27,8,0,0,7);x.fill();sp(k%5===3?'cactus':k%5===1?'chariot':'valise/'+k%4,X,y,k%5===3||k%5===1?82:150)}
+      // reliés : on voit passer l'autre en transparence sur sa propre piste
+      if(NET){const o=this.p[1-i],y=Y0-(o.d-q.d);if(y>-80&&y<H+80){const X=pt(y),pe=clamp((this.cx(o.d+30)-this.cx(o.d-30))/60,-.7,.7);x.globalAlpha=.5;tet(1-i,X-pe*62,y+62,58,{l:0,r:pe*.4,m:o.ko>0?'ko':''});sp('bagages/'+(1-i)+'/'+(o.ko>0?0:1),X,y,104,{r:o.ko>0?o.ang:pe*.8});x.globalAlpha=1}}
       // chariot
       const X=C+this.cx(q.d),pe=clamp((this.cx(q.d+30)-this.cx(q.d-30))/60,-.7,.7),dv=q.der>0?q.der*24*-Math.sign(pe||1):0,ko=q.ko>0;x.fillStyle='#2b1b3f33';x.beginPath();x.ellipse(X+dv,Y0+36,42,56,0,0,7);x.fill();
       if(q.v>430&&!ko){x.strokeStyle='#ffffffcc';x.lineWidth=4;for(const e of[-34,0,34]){const y=Y0+100+((performance.now()/6+e*7)%30);x.beginPath();x.moveTo(X+e,y);x.lineTo(X+e-pe*20,y+30);x.stroke()}}
-      tet(i,X+dv-pe*62,Y0+62,58,{m:ko?'ko':q.der>.35?'peur':q.v>430?'dents':'',l:0,r:pe*.4});sp('bagages/'+i+'/'+(ko?0:1),X+dv+(q.v>60?R(-1,1):0),Y0,104,{r:ko?q.ang:pe*.8+q.der*.25*Math.sign(pe)});
+      tet(i,X+dv-pe*62,Y0+62,58,{m:ko?'ko':q.der>.35?'peur':q.v>430?'dents':'',l:0,r:pe*.4});sp('bagages/'+i+'/'+(ko?0:1),X+dv+(q.v>60?R(-1,1):0),Y0,104,{r:ko?q.ang:pe*.8+q.der*.25*Math.sign(pe)});if(NET&&q.ko>.7){sp('bim',X,Y0-70,130,{r:.15});txt('OUPS',X,Y0-70,28,COL[0])}
       x.restore();
     }
-    rect(W/2-3,0,6,H,INK);for(const q of this.va){x.globalAlpha=Math.min(1,q.t*2);sp('valise/'+q.c,q.x,q.y,58,{r:q.r});x.globalAlpha=1}
+    if(!NET)rect(W/2-3,0,6,H,INK);for(const q of this.va){if(lui(q.i))continue;x.globalAlpha=Math.min(1,q.t*2);sp('valise/'+q.c,NET?q.x-W*(q.i?.75:.25)+W/2:q.x,q.y,58,{r:q.r});x.globalAlpha=1}
     // progression
-    const a=54,b=H-40;rect(W/2-9,a-6,18,b-a+12,INK,9);rect(W/2-5,a-2,10,b-a+4,'#fff',5);for(const v of this.V)rect(W/2-5,b-(b-a)*(v+this.ZB)/this.fin,10,Math.max(3,(b-a)*this.ZB/this.fin),'#e2505a');for(const i of[0,1])tet(i,W/2+(i?21:-21),b-(b-a)*Math.min(1,this.p[i].d/this.fin),32,{t:'jeton'});
+    const a=54,b=H-(NET?100:40),M=NET?(NET.me?70:W-70):W/2;rect(M-9,a-6,18,b-a+12,INK,9);rect(M-5,a-2,10,b-a+4,'#fff',5);for(const v of this.V)rect(M-5,b-(b-a)*(v+this.ZB)/this.fin,10,Math.max(3,(b-a)*this.ZB/this.fin),'#e2505a');for(const i of[0,1])tet(i,M+(i?21:-21),b-(b-a)*Math.min(1,this.p[i].d/this.fin),32,{t:'jeton'});
     drawPad(0,held(0)?'FONCE':'APPUIE');drawPad(1,held(1)?'FONCE':'APPUIE');if(this.msg)pill(this.ga,this.msg);
   }
 };
@@ -1667,41 +1695,45 @@ G.chariots={
 /* ---------- chacun son téléphone : la liaison ----------
    Un service public (PeerJS) met les deux téléphones en contact ; ensuite ils se parlent directement.
    Rien d'autre dans le jeu ne connaît ce tuyau : une app pourra en brancher un différent. */
-const VERS=7,SRV=store.get('sig',null)||'wss://0.peerjs.com/peerjs';
+const VERS=8,SRV=store.get('sig',null)||'wss://0.peerjs.com/peerjs';
 const GLACE={iceServers:[{urls:'stun:stun.l.google.com:19302'},{urls:['turn:eu-0.turn.peerjs.com:3478','turn:us-0.turn.peerjs.com:3478'],username:'peerjs',credential:'peerjsp'}]};
 const cle=()=>[...crypto.getRandomValues(new Uint8Array(8))].map(b=>b.toString(36)).join('').slice(0,12);
 // role 0 : crée la partie et attend. role 1 : rejoint avec le code.
 // quoi : {pret(){}, ouvert(){}, recu(o){}, coupe(){}, refus(raison){}}
 function liaison(role,code,quoi){
-  const moi='jeuxadeux-'+code+(role?'-'+cle():''),lui='jeuxadeux-'+code,tok=cle(),gid=cle();
-  let ws=null,wsok=false,pc=null,dc=null,cid='',src='',file=[],n=0,fini=false,ami=null,vu=0,essai=0;
+  let moi='jeuxadeux-'+code+(role?'-'+cle():''),lui='jeuxadeux-'+code;const tok=cle(),gid=cle();
+  let ws=null,wsok=false,pc=null,dc=null,vc=null,cid='',src='',file=[],n=0,fini=false,ami=null,vu=0,essai=0;
   const env=(type,dst,p)=>{if(ws&&ws.readyState===1)ws.send(JSON.stringify(p?{type,payload:p,dst}:{type}))};
   const me={on:false,lat:60,
     dit(o){if(dc&&dc.readyState==='open'){try{dc.send(JSON.stringify(o));return true}catch(e){}}return false},
+    vite(o){if(vc&&vc.readyState==='open'){if(vc.bufferedAmount<9000)try{vc.send(JSON.stringify(o))}catch(e){}}else this.dit(o)},
+    // après la première rencontre, on se retrouve avec un code secret gardé par les deux téléphones
+    change(c){if(fini)return;moi='jeuxadeux-'+c+(role?'-'+cle():'');lui='jeuxadeux-'+c;if(ws)ws.close()},
     charge(){return dc?dc.bufferedAmount:0},
     vivant(){vu=performance.now()},
     ferme(){fini=true;clearInterval(tic);if(ws)ws.close();setTimeout(()=>{if(pc)pc.close()},250)}};
-  const lache=()=>{const p=pc;pc=dc=null;if(p)p.close();if(me.on){me.on=false;quoi.coupe()}};
+  const lache=()=>{const p=pc;pc=dc=vc=null;if(p)p.close();if(me.on){me.on=false;quoi.coupe()}};
   const relais=()=>{
     if(fini||ws&&ws.readyState<2)return;let w;try{w=ws=new WebSocket(SRV+'?key=peerjs&id='+moi+'&token='+tok+'&version=1.5.4')}catch(e){return quoi.refus('net')}
     w.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(x){return}if(fini||w!==ws)return;
       if(m.type==='OPEN'){wsok=true;quoi.pret();if(role&&!me.on)appelle()}
-      else if(m.type==='ID-TAKEN')quoi.refus('pris');else if(m.type==='EXPIRE'){if(role&&!me.on)quoi.refus('inconnu')}
+      else if(m.type==='ID-TAKEN')quoi.refus('pris');else if(m.type==='EXPIRE'){if(role&&!me.on&&quoi.refus('inconnu'))essai=performance.now()-2500}
       else if(m.type==='OFFER'&&!role)repond(m);else if(m.type==='ANSWER'&&role&&pc&&m.payload.connectionId===cid)pc.setRemoteDescription(m.payload.sdp).then(vide).catch(()=>{});
       else if(m.type==='CANDIDATE'&&pc&&m.payload.connectionId===cid){file.push(m.payload.candidate);if(pc.remoteDescription)vide()}};
     w.onclose=()=>{if(w!==ws||fini)return;if(!wsok)quoi.refus('net');wsok=false};
   };
   const vide=()=>{for(const c of file.splice(0))pc.addIceCandidate(c).catch(()=>{})};
-  const neuf=(id,dst)=>{if(pc)pc.close();cid=id;file=[];const p=pc=new RTCPeerConnection(GLACE);
+  const neuf=(id,dst)=>{if(pc)pc.close();vc=null;cid=id;file=[];const p=pc=new RTCPeerConnection(GLACE);
     p.onicecandidate=e=>{if(e.candidate&&p===pc)env('CANDIDATE',dst,{candidate:e.candidate,type:'data',connectionId:id})};
     p.onconnectionstatechange=()=>{if(p===pc&&(p.connectionState==='failed'||p.connectionState==='closed'))lache()};return p};
   const branche=d=>{dc=d;d.onopen=()=>{if(d!==dc)return;vu=performance.now();me.on=true;quoi.ouvert()};d.onclose=()=>{if(d===dc)lache()};
     d.onmessage=e=>{if(d!==dc)return;vu=performance.now();let o;try{o=JSON.parse(e.data)}catch(x){return}
       if(o.k==='p')me.dit({k:'q',t:o.t});else if(o.k==='q')me.lat+=(Math.min(400,performance.now()-o.t)-me.lat)*.3;else quoi.recu(o)}};
-  const appelle=async()=>{essai=performance.now();const id='dc_'+gid+'_'+(++n),p=neuf(id,lui);branche(p.createDataChannel('jeu'));
+  const rapide=d=>{vc=d;d.onmessage=e=>{if(d!==vc)return;vu=performance.now();let o;try{o=JSON.parse(e.data)}catch(x){return}quoi.recu(o)}};
+  const appelle=async()=>{essai=performance.now();const id='dc_'+gid+'_'+(++n),p=neuf(id,lui);branche(p.createDataChannel('jeu'));rapide(p.createDataChannel('vite',{ordered:false,maxRetransmits:0}));
     try{const o=await p.createOffer();await p.setLocalDescription(o);if(p===pc)env('OFFER',lui,{sdp:{type:o.type,sdp:o.sdp},type:'data',connectionId:id,label:id,reliable:true,serialization:'json'})}catch(e){}};
   const repond=async m=>{const id=m.payload.connectionId,g=id.split('_')[1];if(me.on&&ami!==g)return; // la place est déjà prise
-    ami=g;src=m.src;if(me.on)lache();const p=neuf(id,src);p.ondatachannel=e=>{if(p===pc)branche(e.channel)};
+    ami=g;src=m.src;if(me.on)lache();const p=neuf(id,src);p.ondatachannel=e=>{if(p===pc)(e.channel.label==='vite'?rapide:branche)(e.channel)};
     try{await p.setRemoteDescription(m.payload.sdp);vide();const a=await p.createAnswer();await p.setLocalDescription(a);if(p===pc)env('ANSWER',src,{sdp:{type:a.type,sdp:a.sdp},type:'data',connectionId:id})}catch(e){}};
   let nb=0;const tic=setInterval(()=>{if(fini)return;nb++;const t=performance.now();
     if(nb%5===0)env('HEARTBEAT');
@@ -1731,8 +1763,12 @@ function colle(a,d){for(const k in d){if(k==='#')a.length=d[k];else if(k==='-')f
 
 // ce que chaque jeu a de particulier à deux téléphones. qui(p,h) : p a-t-il le droit de toucher ? att : écran d'attente. vue : retouches pour l'écran de p.
 const REG={
+  hockey:{vite:['k','m','wait','cote','st'],pos:S=>[S.k,...S.m]},
+  volley:{vite:['s','k','wait','camp','nt','ech','sm'],pos:S=>[S.k,...S.s],saut(){const q=this.s[1];if(q.y>=0)q.vy=-560}},
   mime:{non:true},
-  reflexe:{vif:1},ballon:{vif:1},patate:{vif:1},intrus:{vif:1},
+  pouces:{aide:'Tape le plus vite possible, n’importe où sur ton écran, pour pousser l’autre hors de l’accoudoir.\n30 secondes maximum.'},
+  reflexe:{vif:1},ballon:{vif:1},patate:{vif:1},
+  intrus:{vif:1,aide:'Chacun sa grille sur son téléphone, avec un seul intrus dedans.\nTouche le tien avant l’autre.\nUne erreur et ta grille se bloque un instant. Premier à 5.'},
   qui:{qui:()=>true,aide:'Une question, deux votes en même temps : MOI ou TOI.\nChacun vote sur son téléphone, dans sa colonne.\nVous marquez un point si vous êtes d’accord.'},
   pref:{qui:()=>true,aide:'L’un choisit ce qu’il préfère, l’autre devine sa réponse.\nChacun vote sur son téléphone, dans sa colonne.\nBonne réponse : le devin marque. 10 questions.'},
   dessin:{aide:'L’un dessine un mot débile, l’autre voit le dessin en direct et devine à voix haute.\nPas de lettres, pas de mimes, pas de bruitages.\n6 dessins, 60 secondes chacun, vous jouez en équipe.',
@@ -1779,7 +1815,7 @@ function tape(k,e,a,b){
   const id='r'+NET.me+'_'+e.pointerId;let h;if(ac&&ac.state==='suspended')ac.resume();if(k==='d'){if(state==='play')eveil();h=hit(a,b)}
   if(NET.me){
     if(k==='d'){if(state!=='play'&&state!=='count'||state==='play'&&!permis(1,h))return;fing.set(id,{id,p:1,x:cur.id==='limaces'?W/2+a/2:a,y:b})}
-    const f=fing.get(id);if(!f)return;if(k==='m'){f.x=cur.id==='limaces'?W/2+a/2:a;f.y=b}else if(k!=='d')fing.delete(id);
+    const f=fing.get(id);if(!f)return;if(k==='m'){f.x=cur.id==='limaces'?W/2+a/2:a;f.y=b;if(vite()&&NET.sim)return}else if(k!=='d')fing.delete(id);
     NET.co.dit({k:'t',e:k,i:id,a:net1(a),b:net1(b),h});return}
   // jeux de réflexes : mes doigts prennent le même retard que les siens, pour que personne ne soit avantagé
   const t=reg().vif?Math.min(250,NET.co.lat):0;t?setTimeout(()=>{if(NET)doigt(k,0,id,a,b,h)},t):doigt(k,0,id,a,b,h);
@@ -1791,8 +1827,9 @@ let PAN={n:0},FIN={n:0};
 function envoie(){
   if(!NET||NET.me||!NET.pret||NET.co.charge()>60000)return;
   const h=held(0),g={};if(cur&&state!=='menu')for(const k in cur)if(!FIXE.has(k)&&typeof cur[k]!=='function')g[k]=cur[k];
-  const id=cur&&state!=='menu'?cur.id:'',S={u:{id,st:state,pts,cnt,W,H,sh:shake>.02?shake:0,tn:TN?{s:TN.s,i:TN.i}:0,pan:{...PAN,on:$('over').classList.contains('on')},fin:FIN,h:h?[h.x,h.y]:0},g};
+  const id=cur&&state!=='menu'?cur.id:'',S={u:{id,st:state,pts,cnt,W,H,sh:shake>.02?shake:0,tn:TN?{s:TN.s,i:TN.i,n:TN.n}:0,pan:{...PAN,on:$('over').classList.contains('on')},fin:FIN,h:h?[h.x,h.y]:0},g};
   if(id!==NET.sid){NET.sid=id;NET.S.g={};NET.neuf=NET.neuf||1}
+  const V=vite();if(V&&!NET.neuf&&V.every(k=>k in NET.S.g)){NET.co.vite({k:'v',n:++NET.vn,e:PAN.n,a:NET.ack,h:h?[net1(h.x),net1(h.y)]:0,v:V.map(k=>copie(cur[k]))});for(const k of V)g[k]=NET.S.g[k]}
   const d=diff(NET.S,S);if(d||NET.ev.length||NET.neuf){NET.co.dit({k:'s',d:d||{},z:NET.neuf||0,ev:NET.ev});NET.ev=[];NET.neuf=0}
 }
 function recoit(o){
@@ -1800,12 +1837,12 @@ function recoit(o){
   if(!u.id){if(cur||state!=='menu')menu()}
   else{
     if(!G[u.id]||!jouable(u.id))return;
-    if(!cur||cur.id!==u.id||!$('game').classList.contains('on')){oublie(k=>k.startsWith('fond/'));cur=G[u.id];cur.id=u.id;NET.pred=null;fing.clear();for(const s of['menu','perso','lien'])$(s).classList.remove('on');$('game').classList.add('on');$('over').classList.remove('on');NET.pn=-1;W=0}
-    if(o.z)fing.clear();for(const k in g)cur[k]=g[k];state=u.st;cnt=u.cnt;TN=u.tn||null;if(u.sh)shake=u.sh;
+    if(!cur||cur.id!==u.id||!$('game').classList.contains('on')){oublie(k=>k.startsWith('fond/'));cur=G[u.id];cur.id=u.id;NET.pred=null;fing.clear();ecran('game');$('over').classList.remove('on');NET.pn=-1;W=0}
+    if(o.z)fing.clear();const V=u.st==='play'&&NET.va===u.pan.n&&reg().vite;for(const k in g)if(!V||!V.includes(k))cur[k]=g[k];state=u.st;cnt=u.cnt;TN=u.tn||null;if(u.sh)shake=u.sh;
     if(W!==u.W||H!==u.H){W=u.W;H=u.H;couche=W>H;resize()}
     if(u.h)fing.set('h0',{id:'h0',p:0,x:u.h[0],y:u.h[1]});else fing.delete('h0');
     const b=u.pts.join()+u.st+(TN?TN.s.join():'');pts=u.pts;
-    if(u.fin.n!==NET.fn){const f=u.fin;if(NET.fn!==undefined&&f.n>NET.fn&&f.id===cur.id)range(f.w);NET.fn=f.n}
+    if(u.fin.n!==NET.fn){const f=u.fin;if(NET.fn!==undefined&&f.n>NET.fn){if(f.id==='tournoi')gagneTournoi(f.w);else if(f.id===cur.id)range(f.w)}NET.fn=f.n}
     if(b!==NET.b){NET.b=b;bar()}
     const p=u.pan;if(p.on&&p.n!==NET.pn){NET.pn=p.n;panel(p.e,p.t,p.p,p.b,p.c,p.g)}else if(p.on&&cur.niv)niveau();$('over').classList.toggle('on',!!p.on);
   }
@@ -1816,20 +1853,42 @@ const agit=(...a)=>{NET.co.dit({k:'a',a});return true};
 const invite=()=>!!(NET&&NET.me);
 function action(a){
   const[q,v]=a;if(q==='o'){if(state==='menu'&&G[v]&&jouable(v))open_(v)}else if(q==='go')$('go').onclick();else if(q==='pause')pause();else if(q==='menu'){if(performance.now()>=goAt)menu()}
-  else if(q==='nv')$('nv'+(v?1:0)).onclick();else if(q==='tn'){if(state==='menu')tournoi()}else if(q==='pif'){if(state==='menu')$('rnd').onclick()}
+  else if(q==='nv')$('nv'+(v?1:0)).onclick();else if(q==='tn'){if(state==='menu'&&[3,5,7].includes(v))tournoi(v,!!a[2])}else if(q==='pif'){if(state==='menu')$('rnd').onclick()}
 }
 // scores gardés sur chaque téléphone, dans le sens de ses propres joueurs
 const sens=t=>NET&&NET.loc!==NET.me?[t[1],t[0]]:t;
 function range(w){
+  note(cur.id,cur.coop?2:w===null?-1:w);
   if(cur.coop){if(pts[0]>best(cur.id)){store.set('best_'+cur.id,pts[0]);return'\nNouveau record !'}}
   else if(w!==null){const t=wins(cur.id).slice();t[w]++;store.set('w_'+cur.id,sens(t))}return'';
 }
-// mon palet et mon volleyeur suivent mon doigt sans attendre l'aller-retour
+// ---------- jeux où chaque instant compte : l'invité calcule la suite chez lui ----------
+// L'hôte envoie sa position 60 fois par seconde sur une voie rapide (un message perdu n'est pas renvoyé).
+// L'invité repart de là, rejoue ses propres gestes que l'hôte n'avait pas encore reçus, puis glisse en douceur vers le résultat.
+let MUET=false;
+const vite=()=>state==='play'&&reg().vite;
+function simule(S,e){
+  if(S.fige)return;const V=reg().vite,g=cur,o={},F=[...fing],sp=pts,sh=shake,av=copie(S);
+  for(const k of V){o[k]=g[k];g[k]=S[k]}
+  fing.clear();if(NET.h0)fing.set('h0',{p:0,x:NET.h0[0],y:NET.h0[1]});if(e.f)fing.set('moi',{p:1,x:e.f[0],y:e.f[1]});
+  pts=[0,0];MUET=true;let but=false;
+  try{if(e.j)reg().saut.call(g);g.update(e.dt);but=pts[0]+pts[1]>0;for(const k of V)S[k]=g[k]}
+  finally{MUET=false;pts=sp;shake=sh;fing.clear();for(const[k,f]of F)fing.set(k,f);for(const k of V)g[k]=o[k]}
+  if(but){Object.assign(S,av);S.fige=true} // un point : c'est l'hôte qui décide, on attend sa réponse
+}
+function rejoue(o){
+  const u=NET.S.u,V=vite();if(!V||o.n<=NET.vn||!u.pan||o.e!==u.pan.n)return;NET.vn=o.n;NET.va=o.e;NET.h0=o.h;V.forEach((k,i)=>cur[k]=o.v[i]);
+  const S={},P=reg().pos,av=NET.sim&&P(NET.sim).map((q,i)=>[q.x+NET.err[i][0],q.y+NET.err[i][1]]);for(const k of V)S[k]=copie(cur[k]);
+  NET.H=NET.H.filter(h=>h.n>o.a);let t=0;for(const h of NET.H){if((t+=h.dt)>.35)break;simule(S,h)}
+  NET.sim=S;NET.err=P(S).map((q,i)=>{const e=av?[av[i][0]-q.x,av[i][1]-q.y]:[0,0];return Math.hypot(...e)>150?[0,0]:e});
+}
 function devine(dt){
-  if(!NET.me||state!=='play'||!cur)return null;const f=held(1);
-  if(cur.id==='hockey'&&cur.m){const g=cur.g,m=cur.m[1],q=NET.pred=NET.pred||{x:m.x,y:m.y};if(f){const tx=clamp(f.x-g.X,36,g.w/2-10),ty=clamp(f.y-g.Y,10-g.h/2,g.h/2-10),d=Math.hypot(tx-q.x,ty-q.y),s=Math.min(1,1900*dt/(d||1));q.x+=(tx-q.x)*s;q.y+=(ty-q.y)*s}else{q.x+=(m.x-q.x)*.3;q.y+=(m.y-q.y)*.3}return{m:[cur.m[0],{...m,...q}]}}
-  if(cur.id==='volley'&&cur.s){const m=cur.s[1],q=NET.pred=NET.pred||{x:m.x};if(f)q.x+=clamp(clamp(f.x,W/2+42,W-30)-q.x,-cur.vit*dt,cur.vit*dt);else q.x+=(m.x-q.x)*.3;return{s:[cur.s[0],{...m,x:q.x}]}}
-  return null;
+  if(!NET.me||!cur)return null;const V=vite();if(!V||!NET.sim){NET.sim=null;NET.H=[];return null}
+  const f=held(1),h={n:++NET.in,dt,f:f?[f.x,f.y]:0,j:0};
+  if(f&&reg().saut){f.sy=f.sy===undefined?f.y:Math.max(f.sy,f.y);if(f.sy-f.y>26){f.sy=f.y;h.j=1}}
+  NET.H.push(h);if(NET.H.length>90)NET.H.shift();NET.co.vite({k:'f',n:h.n,i:f?f.id:0,a:f?net1(f.x):0,b:f?net1(f.y):0});
+  simule(NET.sim,h);const S=copie(NET.sim),c=Math.exp(-13*dt);delete S.fige;
+  reg().pos(S).forEach((q,i)=>{const e=NET.err[i];e[0]*=c;e[1]*=c;q.x+=e[0];q.y+=e[1]});return S;
 }
 function dessine(dt){
   if(!NET)return cur.draw();const g=reg(),a=g.att&&g.att.call(cur,NET.me);if(a)return passe(a[0],a[1],1);
@@ -1840,46 +1899,57 @@ function dessine(dt){
 /* ---------- chacun son téléphone : l'écran pour se relier ---------- */
 const propre=o=>{const L=(v,T)=>T.includes(v)?v:T[0],I=(v,n)=>Number.isInteger(v)&&v>=0&&v<n?v:0;o=o||{};return{n:String(o.n||'L’autre').slice(0,10),h:L(o.h,COIF),m:L(o.m,HUM),a:L(o.a,ACCS),hc:I(o.hc,TIF.length),sk:I(o.sk,PEAU.length)}};
 function joueurs(L){JO=L;L.forEach((j,i)=>NOM[i]=j.n);oublie(k=>/^(tete|jeton|poing|vj)/.test(k));for(const k in vu)delete vu[k];vu[0]=vu[1]='';amorce()}
-let LJ=0;
+let LJ=0,CODE='';
+const adresse=c=>location.origin+location.pathname+'#'+c;
+// un lien reçu par message : jeux-a-deux/#12345
+function lienRecu(){const m=/^#(\d{5})$/.exec(location.hash);if(!m)return;history.replaceState(null,'',location.pathname);if(NET)return annonce('Vous êtes déjà reliés');CODE=m[1];if(!$('perso').classList.contains('on'))lien('qui')}
+function envoieLien(c){const u=adresse(c),t='On joue ? Touche ce lien :';if(navigator.share)navigator.share({text:t,url:u}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(t+' '+u).then(()=>annonce('Lien copié'),()=>annonce('Dicte-lui plutôt le code'));else annonce('Dicte-lui plutôt le code')}
 function lien(e,s=''){
   const t=$('lien'),b=(id,c,x)=>`<button id="${id}" class="big3" style="--c:${c}">${x}</button>`,tete=i=>`<svg viewBox="-135 -200 270 320">${visage(JO[i],i,{l:i?-1:1})}</svg>`;
-  for(const q of['menu','game','perso'])$(q).classList.remove('on');t.classList.add('on');t.dataset.e=e;let h='';
-  if(e==='qui')h=`<h2>Qui tient ce téléphone ?</h2><div class="duo">${[0,1].map(i=>`<button id="lq${i}" class="tt t${i}">${tete(i)}<b>${esc(JO[i].n)}</b></button>`).join('')}</div><p>L’autre fait pareil sur le sien. Il faut Internet sur les deux.</p>`;
+  ecran('lien');t.dataset.e=e;let h='';
+  if(e==='qui')h=`<h2>Qui tient ce téléphone ?</h2><div class="duo">${[0,1].map(i=>`<button id="lq${i}" class="tt t${i}">${tete(i)}<b>${esc(JO[i].n)}</b></button>`).join('')}</div><p>${CODE?'On t’attend dans la partie '+CODE+'.':'L’autre fait pareil sur le sien. Il faut Internet sur les deux.'}</p>`;
   if(e==='choix')h=`<div class="duo une"><span class="tt t${LJ}">${tete(LJ)}<b>${esc(JO[LJ].n)}</b></span></div>${b('lcree','#f2494f','Créer la partie')}${b('lva','#3b74f2','J’ai un code')}<p>L’un crée la partie, l’autre tape son code.</p>`;
-  if(e==='attend')h=`<h2>Ton code</h2><div class="code">${[...s].map(c=>`<i>${c}</i>`).join('')||'<em>…</em>'}</div><p>Sur l’autre téléphone : « Chacun son téléphone », puis « J’ai un code ».</p><p class="pul">On attend l’autre…</p>`;
+  if(e==='attend')h=`<h2>Ton code</h2><div class="code">${[...s].map(c=>`<i>${c}</i>`).join('')||'<em>…</em>'}</div>${s?b('lsh','#23a455','Envoyer un lien'):''}<p>Ou sur l’autre téléphone : « Chacun son téléphone », puis « J’ai un code ».</p><p class="pul">On attend l’autre…</p>`;
   if(e==='tape')h=`<h2>Tape le code</h2><input id="lcode" inputmode="numeric" pattern="[0-9]*" maxlength="5" autocomplete="off" aria-label="Code de la partie">${b('lok','#23a455','Rejoindre')}<p id="lmsg">${esc(s)}</p>`;
+  if(e==='retrouve')h=`<div class="duo une">${[LJ,1-LJ].map(i=>`<span class="tt t${i}">${tete(i)}</span>`).join('')}</div><h2 class="pul">On cherche ${esc(s)}…</h2><p>Sur l’autre téléphone : ouvrez le jeu et touchez « Rejouer avec ${esc(JO[LJ].n)} ».</p>`;
   if(e==='relie')h=`<h2>On cherche l’autre…</h2><p class="pul">Quelques secondes, promis.</p>`;
   if(e==='mot')h=`<h2>Oups</h2><p>${esc(s)}</p>${b('lre','#f2494f','Réessayer')}`;
   t.innerHTML=`<div class="boite">${h}</div><button id="lret">Retour au menu</button>`;t.scrollTop=0;
-  $('lret').onclick=()=>raccroche();const c=(id,f)=>{const q=$(id);if(q)q.onclick=f};
-  [0,1].forEach(i=>c('lq'+i,()=>{LJ=i;beep(400,.06,'sine');lien('choix')}));c('lcree',()=>relie(0));c('lva',()=>{lien('tape');$('lcode').focus()});c('lre',()=>{coupeTout();lien('choix')});
+  $('lret').onclick=()=>{CODE='';raccroche()};const c=(id,f)=>{const q=$(id);if(q)q.onclick=f};
+  [0,1].forEach(i=>c('lq'+i,()=>{LJ=i;beep(400,.06,'sine');if(CODE){const k=CODE;CODE='';relie(1,k)}else lien('choix')}));c('lsh',()=>envoieLien(s));c('lcree',()=>relie(0));c('lva',()=>{lien('tape');$('lcode').focus()});c('lre',()=>{coupeTout();lien('choix')});
   const ok=()=>{const v=$('lcode').value.replace(/\D/g,'');if(v.length!==5){$('lmsg').textContent='Il faut 5 chiffres.';return}$('lcode').blur();relie(1,v)};c('lok',ok);if($('lcode')){$('lcode').onkeydown=e=>{if(e.key==='Enter')ok()};$('lcode').oninput=()=>{$('lcode').value=$('lcode').value.replace(/\D/g,'')}}
 }
-function relie(role,code=String(10000+Math.random()*90000|0)){
-  const net=NET={me:role,code,loc:LJ,co:null,pret:false,ev:[],S:{u:{},g:{}},sid:null,neuf:2};lien(role?'relie':'attend');
+function retrouve(){const a=store.get('ami',null);if(!a)return;LJ=a.j?1:0;relie(a.r?1:0,a.c,a.n)}
+function relie(role,code=String(10000+Math.random()*90000|0),ami=''){
+  const net=NET={me:role,code,ami,sec:ami?code:cle()+cle(),loc:LJ,co:null,pret:false,ev:[],S:{u:{},g:{}},sid:null,neuf:2};if(ami)lien('retrouve',ami);else lien(role?'relie':'attend');
   const moi={...JO[LJ]},non=m=>{if(NET!==net||net.vu)return;if(role){coupeTout();lien('tape',m)}else{coupeTout();lien('mot',m)}};
-  net.fin=setTimeout(()=>{if(role)non('Ça ne passe pas sur ce réseau. Mettez les deux téléphones sur le même wifi, ou tous les deux en 4G.')},20000);
+  if(!ami)net.fin=setTimeout(()=>{if(role)non('Ça ne passe pas sur ce réseau. Mettez les deux téléphones sur le même wifi, ou tous les deux en 4G.')},20000);
   net.co=liaison(role,code,{
-    pret(){if(NET===net&&!role&&!net.vu)lien('attend',code)},
-    refus(r){if(NET!==net||net.vu)return;if(r==='pris'&&!role){coupeTout();return relie(0)}non(r==='net'?'Pas d’Internet. Il en faut sur les deux téléphones pour se relier.':'Personne avec ce code. Vérifie-le, et garde l’autre téléphone allumé.')},
-    ouvert(){if(NET===net)net.co.dit({k:'h',v:VERS,j:moi})},
+    pret(){if(NET===net&&!role&&!net.vu&&!ami)lien('attend',code)},
+    refus(r){if(NET!==net||net.vu)return;if(ami){if(r==='pris')net.pris=true;if(r!=='net'||net.pris)return true}if(r==='pris'&&!role){coupeTout();return relie(0)}non(r==='net'?'Pas d’Internet. Il en faut sur les deux téléphones pour se relier.':'Personne avec ce code. Vérifie-le, et garde l’autre téléphone allumé.')},
+    ouvert(){if(NET===net)net.co.dit({k:'h',v:VERS,j:moi,r:net.sec})},
     recu(o){if(NET!==net)return;
-      if(o.k==='h'){if(o.v!==VERS)return non('Vos deux téléphones n’ont pas la même version. Fermez le jeu et rouvrez-le sur les deux.');bonjour(net,o.j,moi)}
+      if(o.k==='h'){if(o.v!==VERS)return non('Vos deux téléphones n’ont pas la même version. Fermez le jeu et rouvrez-le sur les deux.');bonjour(net,o.j,moi,o.r)}
       else if(o.k==='bye'){coupeTout();menu();annonce(NOMP+' a quitté la partie')}
       else if(!net.pret)return;
       else if(o.k==='s'){if(role)recoit(o)}
+      else if(o.k==='v'){if(role)rejoue(o)}
+      else if(o.k==='r')vois(1-role,o.i)
       else if(role)return;
+      else if(o.k==='f'){if(o.n>net.ack){net.ack=o.n;if(o.i)doigt('m',1,String(o.i),+o.a||0,+o.b||0)}}
       else if(o.k==='t')doigt(o.e,1,String(o.i),+o.a||0,+o.b||0,typeof o.h==='string'?o.h:undefined);
       else if(o.k==='a'&&Array.isArray(o.a))action(o.a)},
-    coupe(){if(NET!==net||!net.pret)return;net.pret=false;for(const k of[...fing.keys()])fing.delete(k);if(!role)pause();perdu(true)}
+    coupe(){if(NET!==net||!net.pret)return;net.pret=false;for(const k of[...fing.keys()])fing.delete(k);if(!role)pause();perdu(true);boutonRea()}
   });
 }
 let NOMP='';
-function bonjour(net,j,moi){
-  clearTimeout(net.fin);net.S={u:{},g:{}};net.sid=null;net.neuf=2;net.pret=true;net.ev=[];perdu(false);
-  if(!net.vu){net.vu=true;const l=propre(j);NOMP=l.n;joueurs(net.me?[l,moi]:[moi,l]);menu();good();annonce('Relié avec '+NOMP+' !')}
+function bonjour(net,j,moi,sec){
+  clearTimeout(net.fin);net.S={u:{},g:{}};net.sid=null;net.neuf=2;net.vn=net.ack=net.in=0;net.va=-1;net.sim=null;net.H=[];net.pret=true;net.ev=[];perdu(false);boutonRea();
+  if(!net.vu){net.vu=true;const l=propre(j);NOMP=l.n;
+    const c=net.me?/^[a-z0-9]{8,40}$/.test(sec)?sec:'':net.sec;if(c){store.set('ami',{c,r:net.me,j:net.loc,n:NOMP});if(!net.ami)setTimeout(()=>{if(NET===net)net.co.change(c)},3000)}
+    joueurs(net.me?[l,moi]:[moi,l]);menu();good();annonce('Relié avec '+NOMP+' !')}
 }
-function perdu(o){$('perdu').classList.toggle('on',o);if(o){$('pdt').textContent='On a perdu '+NOMP+'…';$('pdc').textContent='Si son jeu s’est fermé, il suffit de retaper le code '+NET.code+'.'}}
+function perdu(o){$('perdu').classList.toggle('on',o);if(o){$('pdt').textContent='On a perdu '+NOMP+'…';$('pdc').textContent='Si son jeu s’est fermé, il suffit de le rouvrir et de toucher « Rejouer avec '+NOM[NET.me]+' ».'}}
 function coupeTout(){const n=NET;NET=null;perdu(false);if(!n)return;clearTimeout(n.fin);if(n.co)n.co.ferme();if(n.vu)joueurs(store.get('joueurs',PDEF.map(p=>({...p}))))}
 function raccroche(){if(NET&&NET.co)NET.co.dit({k:'bye'});coupeTout();menu()}
 let anT;function annonce(s){const a=$('annonce');a.textContent=s;a.classList.add('on');clearTimeout(anT);anT=setTimeout(()=>a.classList.remove('on'),2600)}
@@ -1922,8 +1992,10 @@ function entete(){
   let a=0,b=0;for(const id in G)if(!G[id].coop){const w=wins(id);a+=w[0];b+=w[1]}
   [0,1].forEach(p=>{const n=$('n'+p);n.textContent=NOM[p];n.style.fontSize=NOM[p].length>7?'15px':''});$('sc').textContent=a+' – '+b;
 }
+const ecran=e=>{for(const q of['menu','perso','lien','souv','game'])$(q).classList.toggle('on',q===e)};
 function menu(){
-  state='menu';cur=null;if(wl)wl.release().catch(()=>{});TN=null;couche=false;resize();fing.clear();$('game').classList.remove('on');$('perso').classList.remove('on');$('lien').classList.remove('on');$('menu').classList.add('on');entete();
+  state='menu';cur=null;if(wl)wl.release().catch(()=>{});TN=null;couche=false;resize();fing.clear();ecran('menu');entete();boutonRea();
+  const am=store.get('ami',null);$('ami').hidden=!!NET||!am;if(am)$('ami').textContent='Rejouer avec '+am.n;
   $('net').innerHTML=NET?'Relié avec '+esc(NOMP)+'<small>Touche pour se séparer</small>':'Chacun son téléphone<small>Jouer à deux par Internet</small>';$('net').style.setProperty('--c',NET?'#23a455':'#3b74f2');$('mod').textContent=NET?'Choisissez un jeu, sur n’importe quel téléphone':'Touchez vos têtes pour les changer';$('cou').textContent=NET?'':'Téléphone couché';
   $('fast').innerHTML=$('slow').innerHTML=$('secr').innerHTML='';
   for(const id in G){if(!jouable(id))continue;const g=G[id],b=document.createElement('button');b.className='card';
@@ -1936,7 +2008,7 @@ function menu(){
 
 /* ---------- vos prénoms et vos têtes ---------- */
 let pj=0;
-function perso(p=0){pj=p;$('menu').classList.remove('on');$('perso').classList.add('on');$('perso').scrollTop=0;[0,1].forEach(i=>$('nom'+i).value=JO[i].n);majPerso()}
+function perso(p=0){pj=p;ecran('perso');$('perso').scrollTop=0;[0,1].forEach(i=>$('nom'+i).value=JO[i].n);majPerso()}
 function majPerso(){
   [0,1].forEach(i=>{$('t'+i).innerHTML=svg('tete/'+i+'//'+(i?-1:1)+'/0/c','preserveAspectRatio="xMidYMax meet"');$('t'+i).classList.toggle('on',pj===i)});
   const o=JO[pj],box=$('choix');box.innerHTML='';
@@ -1957,22 +2029,72 @@ function majPerso(){
 $('pif').onclick=()=>{const i=pj;Object.assign(JO[i],{h:pick(COIF),m:pick(HUM),a:pick(ACCS),hc:Math.random()*TIF.length|0,sk:Math.random()*PEAU.length|0});majPerso();beep(500,.05,'sine')};
 $('pret').onclick=()=>{
   JO.forEach((j,i)=>{j.n=(j.n||PDEF[i].n).slice(0,10);NOM[i]=j.n});store.set('joueurs',JO);
-  oublie(k=>/^(tete|jeton|poing|vj)/.test(k));vu[0]=vu[1]='';for(const k in vu)delete vu[k];document.activeElement&&document.activeElement.blur();menu();good();
+  oublie(k=>/^(tete|jeton|poing|vj)/.test(k));vu[0]=vu[1]='';for(const k in vu)delete vu[k];document.activeElement&&document.activeElement.blur();menu();good();if(CODE)lien('qui');
 };
 $('nous').onclick=$('hero').onclick=()=>NET?annonce('Séparez-vous d’abord pour changer de tête'):perso(0);
 
-/* ---------- tournoi : 5 duels au hasard, premier à 3, un gage pour le perdant ---------- */
+/* ---------- gages du tournoi ---------- */
 const GAGES=['porte le sac de l’autre jusqu’à la sortie de l’aéroport.','laisse l’accoudoir jusqu’à l’atterrissage.','fait trois compliments sincères, les yeux dans les yeux.','offre son prochain dessert.','dit « oui, chef » pendant dix minutes.','raconte sa pire honte, à voix basse.','met une photo choisie par l’autre en fond d’écran pendant 24 heures.','mime les consignes de sécurité, discrètement.','parle avec un accent ridicule jusqu’au prochain jeu.','paie le premier café après l’atterrissage.','fait un massage des mains de deux minutes.','laisse l’autre choisir le prochain film.'];
-function tournoi(){
-  if(invite())return agit('tn');
-  const L=Object.keys(G).filter(k=>G[k].duel);for(let i=L.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[L[i],L[j]]=[L[j],L[i]]}
-  const t={L:L.slice(0,5),i:0,s:[0,0]};open_(t.L[0],t);
+/* ---------- petites réactions à s'envoyer quand on est reliés ---------- */
+const REA=[['rire','HA HA HA !'],['langue','Nananère !'],['malin','Trop facile'],['triste','Ouin…'],['peur','Au secours !'],['bisou','Bien joué']];
+let reT=0;
+const figure=(p,m)=>`<svg viewBox="-135 -200 270 320">${visage(JO[p],p,{m,l:p?-1:1})}</svg>`;
+function choixRea(o){const z=$('reb');clearTimeout(reT);z.classList.toggle('on',o);if(!o)return;reT=setTimeout(()=>choixRea(false),5000);
+  z.innerHTML=REA.map(([m,t],i)=>`<button aria-label="${t}">${figure(NET.me,m)}</button>`).join('');[...z.children].forEach((b,i)=>b.onclick=()=>{choixRea(false);if(!NET||!NET.pret)return;NET.co.dit({k:'r',i});vois(NET.me,i)})}
+function vois(p,i){
+  if(!REA[i]||!NET)return;const old=$('rv'+p);if(old)old.remove();const d=document.createElement('div');d.id='rv'+p;d.className='rv r'+p;
+  d.innerHTML=figure(p,REA[i][0])+'<b>'+REA[i][1]+'</b>';$('app').appendChild(d);setTimeout(()=>d.remove(),2300);
+  const m=MUET;MUET=false;if(sound)beep([600,500,440,260,300,520][i],.14,'triangle',[900,300,520,140,700,780][i]);MUET=m;
 }
-$('tnoi').onclick=tournoi;
+$('rea').onclick=()=>choixRea(!$('reb').classList.contains('on'));
+function boutonRea(){const o=!!(NET&&NET.pret);$('app').classList.toggle('duo',o);if(o)$('rea').innerHTML=figure(NET.me,'rire');else choixRea(false)}
+
+/* ---------- souvenirs : qui gagne à quoi ---------- */
+const inv=()=>!!(NET&&NET.loc!==NET.me);
+// w : 0 ou 1 (dans le sens de ce téléphone), -1 pour une égalité, 2 pour une partie en équipe
+function note(id,w){const h=store.get('hist',[]);h.push([id,w>=0&&w<2&&inv()?1-w:w,Math.floor(Date.now()/1000)]);store.set('hist',h.slice(-600))}
+function series(){
+  const h=store.get('hist',[]).filter(q=>q[0]!=='tournoi'&&(q[1]===0||q[1]===1)).map(q=>inv()?1-q[1]:q[1]);let c=0,b=[0,0],w=null,n=0;
+  for(const q of h){n=q===w?n+1:1;w=q;b[q]=Math.max(b[q],n)}c=n;return{w,c,b};
+}
+function souvenirs(){
+  ecran('souv');const L=Object.keys(G).filter(k=>!G[k].coop).map(id=>({id,w:wins(id)})).filter(q=>q.w[0]+q.w[1]),T=[0,1].map(p=>L.reduce((a,q)=>a+q.w[p],0)),S=series(),tn=sens(store.get('tn',[0,0])),
+    h=store.get('hist',[]).filter(q=>q[0]!=='tournoi'),nb=T[0]+T[1]+h.filter(q=>q[1]!==0&&q[1]!==1).length,co=Object.keys(G).filter(k=>G[k].coop&&best(k));
+  const noir=p=>L.map(q=>({...q,e:q.w[1-p]-q.w[p]})).filter(q=>q.e>1).sort((a,b)=>b.e-a.e)[0],s=n=>n>1?'s':'';
+  const tuile=(t,v,c='')=>`<div class="tu"><small>${t}</small><b${c?` style="color:${c}"`:''}>${v}</b></div>`;
+  const bn=p=>{const q=noir(p);return`<div class="bn" style="--c:${PALE[p]}">${figure(p,q?'peur':'rire')}<div><small>La bête noire ${esc(de(p))}</small>${q?`<b>${G[q.id].n}</b><span>${q.w[p]} victoire${s(q.w[p])}, ${q.w[1-p]} défaite${s(q.w[1-p])}</span>`:'<b>Aucune</b><span>Pour l’instant…</span>'}</div>${q?vig(q.id):''}</div>`};
+  $('souv').innerHTML=`<div class="sv"><h2>Nos souvenirs</h2>${!nb?`<p class="rien">Rien à raconter pour l’instant.<br>Jouez une partie, et revenez vous vanter.</p>`:`
+  <div class="tete">${[0,1].map(p=>`<div class="t${p}">${figure(p,T[0]===T[1]?undefined:T[p]>T[1-p]?'rire':'triste')}<b>${T[p]}</b><span>${esc(NOM[p])}</span></div>`).join('')}</div>
+  <div class="tus">${tuile('Parties jouées',nb)}${tuile('Tournois gagnés',`<i style="color:${COL[0]}">${tn[0]}</i> – <i style="color:${COL[1]}">${tn[1]}</i>`)}${tuile('Série en cours',S.c>1?esc(NOM[S.w])+' × '+S.c:'Aucune',S.c>1?COLD[S.w]:'')}${tuile('Plus longue série',Math.max(...S.b)>1?(S.b[0]===S.b[1]?'Ex æquo':esc(NOM[S.b[0]>S.b[1]?0:1]))+' × '+Math.max(...S.b):'Aucune',Math.max(...S.b)>1&&S.b[0]!==S.b[1]?COLD[S.b[0]>S.b[1]?0:1]:'')}</div>
+  ${L.length?bn(0)+bn(1):''}
+  ${co.length?'<h3>En équipe</h3>'+co.map(id=>`<div class="lg">${vig(id)}<div><b>${G[id].n}</b><span>Record : ${best(id)} sur ${G[id].coop}</span></div></div>`).join(''):''}
+  ${L.length?'<h3>Jeu par jeu</h3>'+L.sort((a,b)=>b.w[0]+b.w[1]-a.w[0]-a.w[1]).map(({id,w})=>`<div class="lg">${vig(id)}<div><b>${G[id].n}</b><div class="ba"><i style="flex:${w[0]}">${w[0]||''}</i><i style="flex:${w[1]}">${w[1]||''}</i></div></div></div>`).join(''):''}`}
+  <button id="svr" class="big3" style="--c:#f2494f">Retour au menu</button></div>`;
+  $('souv').scrollTop=0;$('svr').onclick=()=>menu();
+}
+$('sou').onclick=souvenirs;
+
+/* ---------- tournoi : 3, 5 ou 7 manches, avec ou sans jeux tranquilles, un gage pour le perdant ---------- */
+let TC={n:5,mix:false,...store.get('tcfg',{})};
+const but=t=>(t.n+1)/2,fini_=t=>Math.max(...t.s)>=but(t);
+const melange=L=>{for(let i=L.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[L[i],L[j]]=[L[j],L[i]]}return L};
+function reglage(){
+  ecran('lien');const t=$('lien'),b=(v,on,x)=>`<button data-v="${v}" class="${on?'on':''}">${x}</button>`;
+  t.innerHTML=`<div class="boite"><h2>Tournoi</h2><div class="se" id="tcn">${[3,5,7].map(n=>b(n,TC.n===n,n)).join('')}</div><p>${but(TC)} manches gagnantes</p><div class="se" id="tcm">${b(0,!TC.mix,'Que des duels')}${b(1,TC.mix,'Un peu de tout')}</div><p>${TC.mix?'Un duel, un jeu tranquille, un duel…':'Du nerveux du début à la fin'}<br>Le perdant a un gage.</p><button id="tcg" class="big3" style="--c:#f2494f">C’est parti</button></div><button id="lret">Retour au menu</button>`;
+  $('tcn').onclick=e=>{const v=+e.target.dataset.v;if(v){TC.n=v;garde()}};$('tcm').onclick=e=>{const v=e.target.dataset.v;if(v!==undefined){TC.mix=v==='1';garde()}};
+  const garde=()=>{store.set('tcfg',TC);beep(500,.05,'sine');reglage()};$('tcg').onclick=()=>tournoi(TC.n,TC.mix);$('lret').onclick=()=>menu();
+}
+function tournoi(n,mix){
+  if(invite())return agit('tn',n,mix);
+  const K=Object.keys(G),D=melange(K.filter(k=>G[k].duel)),C=melange(K.filter(k=>!G[k].duel&&!G[k].sec&&!G[k].coop&&!G[k].large)),L=mix?D.slice(0,C.length).flatMap((d,i)=>[d,C[i]]):D;
+  const t={L,i:0,s:[0,0],n,mix};open_(t.L[0],t);
+}
+$('tnoi').onclick=reglage;
 function podium(){
-  const w=TN.s[0]>TN.s[1]?0:1;state='podium';good();
+  const w=TN.s[0]>TN.s[1]?0:1;state='podium';good();FIN={n:FIN.n+1,w,id:'tournoi'};gagneTournoi(w);
   panel('t'+w,NOM[w]+' remporte le tournoi !','Score final : '+TN.s[0]+' – '+TN.s[1]+'\nLe gage : '+NOM[1-w]+' '+GAGES[draw1('gage',GAGES.length)],'Nouveau tournoi',COL[w],600);
 }
+function gagneTournoi(w){const t=sens(store.get('tn',[0,0])).slice();t[w]++;store.set('tn',sens(t));note('tournoi',w)}
 // image du panneau : vignette du jeu, gagnant et perdant, trophée ou les deux joueurs
 function affiche(e){
   if(VI[e])return vig(e,'class="vi"');
@@ -1991,24 +2113,24 @@ function panel(e,t,p,b,col,guard){
 }
 function open_(id,t=null){
   if(!jouable(id))return annonce('Celui-là se joue sur un seul téléphone');if(invite())return agit('o',id);
-  oublie(k=>k.startsWith('fond/'));cur=null;TN=t;couche=!!(G[id].duel||G[id].large);$('menu').classList.remove('on');$('game').classList.add('on');$('over').classList.remove('on');
-  resize();cur=G[id];cur.id=id;state='ready';if(cur.niv)cur.hot=false;reset();panel(id,(t?'Duel '+(t.i+1)+' : ':'')+cur.n,(NET&&reg().aide||cur.help)+(!cur.duel?'':NET?'\n'+NOM[0]+' à gauche, '+NOM[1]+' à droite.':rot?'\nCouchez le téléphone, un joueur à chaque bout.':''),'C’est parti')
+  oublie(k=>k.startsWith('fond/'));cur=null;TN=t;couche=!!(G[id].duel||G[id].large);ecran('game');$('over').classList.remove('on');
+  resize();cur=G[id];cur.id=id;state='ready';if(cur.niv)cur.hot=false;reset();panel(id,(t?'Manche '+(t.i+1)+' : ':'')+cur.n,(NET&&reg().aide||cur.help)+(!cur.duel?'':NET?'\n'+NOM[0]+' à gauche, '+NOM[1]+' à droite.':rot?'\nCouchez le téléphone, un joueur à chaque bout.':''),'C’est parti')
 }
 function reset(){fing.clear();btns=[];pts=[0,0];parts=[];shake=0;over=null;cur.start();if(NET&&reg().deb)reg().deb.call(cur);pas();bar()}
 function bar(){
-  if(!cur)return;const t=p=>svg('jeton/'+p),n=p=>'<span class="nm">'+esc(NOM[p])+'</span>';
+if(MUET)return;  if(!cur)return;const t=p=>svg('jeton/'+p),n=p=>'<span class="nm">'+esc(NOM[p])+'</span>';
   $('info').innerHTML=cur.coop?t(0)+n(0)+'<i>'+pts[0]+' / '+cur.coop+'</i>'+n(1)+t(1):t(0)+n(0)+'<i class="p0">'+pts[0]+'</i><i class="p1">'+pts[1]+'</i>'+n(1)+t(1);
-  const w=wins(cur.id);$('tot').textContent=TN?'Tournoi '+TN.s[0]+'–'+TN.s[1]:cur.coop?'':w[0]+w[1]?w[0]+'–'+w[1]:'';
+  const w=wins(cur.id);$('tot').textContent=TN?(W<H?'':'Tournoi ')+TN.s[0]+'–'+TN.s[1]:cur.coop?'':w[0]+w[1]?w[0]+'–'+w[1]:'';
 }
 // w : gagnant (0, 1) ou null pour égalité et jeux en équipe
 function end(w,p,delay=700,title){
-  if(state!=='play')return;state='over';if(w!==null||pts[0]>cur.coop*.6)confettis(w);
+if(MUET)return;  if(state!=='play')return;state='over';if(w!==null||pts[0]>cur.coop*.6)confettis(w);
   let rec='';
   FIN={n:FIN.n+1,w,id:cur.id};rec=range(w);
   if(w!==null&&!cur.coop){if(TN){TN.s[w]++;rec='\nTournoi : '+NOM[0]+' '+TN.s[0]+' – '+TN.s[1]+' '+NOM[1]}}
   const me=over={};
   setTimeout(()=>{if(state!=='over'||over!==me)return;fing.clear();bar();
-    panel(w===null?'duo':'g'+w,title||(w===null?'Égalité':NOM[w]+' gagne !'),p+rec,TN?(Math.max(...TN.s)>2?'Et le gage ?':'Duel suivant'):cur.coop?'Encore':'Revanche !',w===null?'':COL[w],cur.duel?900:400)},delay);
+    panel(w===null?'duo':'g'+w,title||(w===null?'Égalité':NOM[w]+' gagne !'),p+rec+(TN&&w===null?'\nPersonne ne marque, on enchaîne.':''),TN?(fini_(TN)?'Et le gage ?':'Manche suivante'):cur.coop?'Encore':'Revanche !',w===null?'':COL[w],cur.duel?900:400)},delay);
 }
 function launch(){fing.clear();if(cur.duel){state='count';cnt=2.4;beep(330,.08)}else state='play'}
 // l'écran ne doit pas s'éteindre en pleine partie (téléphone sur le front, par exemple)
@@ -2017,21 +2139,21 @@ $('go').onclick=()=>{
   if(performance.now()<goAt||!cur)return;
   if(cur.tilt)capteur();if(state!=='over'||!NET)eveil();
   if(invite())return agit('go');
-  if(state==='podium')return tournoi();
-  if(state==='over'&&TN){if(Math.max(...TN.s)>2)podium();else{TN.i++;open_(TN.L[TN.i],TN)}return}
+  if(state==='podium')return tournoi(TN.n,TN.mix);
+  if(state==='over'&&TN){if(fini_(TN))podium();else{TN.i++;open_(TN.L[TN.i%TN.L.length],TN)}return}
   if(state==='over')reset();else if(state!=='pause'&&state!=='ready')return;
   $('over').classList.remove('on');launch();
 };
 function pause(){if(invite())return cur&&NET.pret&&(state==='play'||state==='count')&&agit('pause');if(state==='play'||state==='count'){state='pause';fing.clear();panel('duo','Pause','Le jeu vous attend.','Reprendre')}}
 $('back').onclick=()=>{if(state==='play'||state==='count')pause();else if(invite())agit('menu');else menu()};
 $('quit').onclick=()=>{if(performance.now()>=goAt)invite()?agit('menu'):menu()};
-$('net').onclick=()=>NET?raccroche():lien('qui');$('pdq').onclick=()=>raccroche();
+$('ami').onclick=retrouve;window.addEventListener('hashchange',lienRecu);$('net').onclick=()=>NET?raccroche():lien('qui');$('pdq').onclick=()=>raccroche();
 $('rnd').onclick=()=>invite()?agit('pif'):open_(pick(Object.keys(G).filter(jouable)));
 $('snd').onclick=()=>{sound=!sound;store.set('sound',sound);$('snd').textContent=sound?'Son : activé':'Son : coupé';good()};
 $('raz').onclick=()=>{
   if(NET)return annonce('Pas pendant que vous êtes reliés');
   if(!$('raz').dataset.ok){$('raz').dataset.ok='1';$('raz').textContent='Sûrs ? Touchez encore pour tout effacer';return}
-  for(const id in G){store.set('w_'+id,[0,0]);store.set('best_'+id,0)}const y=$('menu').scrollTop;menu();$('menu').scrollTop=y;
+  for(const id in G){store.set('w_'+id,[0,0]);store.set('best_'+id,0)}store.set('hist',[]);store.set('tn',[0,0]);const y=$('menu').scrollTop;menu();$('menu').scrollTop=y;
 };
 const at=e=>{const g=$('game'),t=$('stage'),a=rot?e.clientY:e.clientX,b=rot?innerWidth-e.clientX:e.clientY;return[(a-g.offsetLeft-t.offsetLeft-cv.offsetLeft)/cv._s,(b-g.offsetTop-t.offsetTop-cv.offsetTop)/cv._s]};
 cv.addEventListener('pointerdown',e=>{
@@ -2047,7 +2169,7 @@ cv.addEventListener('pointermove',e=>{
 });
 cv.addEventListener('pointerup',e=>{if(NET)return tape('u',e,...at(e));const f=fing.get(e.pointerId);if(!f)return;fing.delete(e.pointerId);[f.x,f.y]=at(e);if(state==='play'&&cur.up)cur.up(f.p,f.x,f.y)});
 cv.addEventListener('pointercancel',e=>NET?tape('c',e,0,0):fing.delete(e.pointerId));
-document.addEventListener('touchmove',e=>{if(!e.target.closest('#menu,#over,#perso,#lien'))e.preventDefault()},{passive:false});
+document.addEventListener('touchmove',e=>{if(!e.target.closest('#menu,#over,#perso,#lien,#souv'))e.preventDefault()},{passive:false});
 document.addEventListener('gesturestart',e=>e.preventDefault());
 document.addEventListener('contextmenu',e=>e.preventDefault());
 document.addEventListener('visibilitychange',()=>{if(document.hidden){pause();envoie()}else if(NET&&NET.co)NET.co.vivant()});
@@ -2069,7 +2191,7 @@ function frame(t){
   if(state==='count'){const n=Math.ceil(cnt/.8),k=(cnt/.8)%1;disc(W/2,H/2,70+k*20,INK);txt(n,W/2,H/2+3,70+k*20,'#ffd23f')}
   x.restore();envoie();
 }
-resize();menu();if(NOUVEAU)perso();
+resize();menu();if(NOUVEAU)perso();lienRecu();
 // images les plus utilisées prêtes d'avance, et police chargée avant la première partie
 function amorce(){for(const p of[0,1])for(const m of['','rire','peur','dents','ko'])image('tete/'+p+'/'+(m===JO[p].m?'':m)+'/'+(p?-1:1)+'/0/')}
 amorce();if(document.fonts)document.fonts.load('20px "Lilita One"').catch(()=>{});
@@ -2078,8 +2200,8 @@ if('serviceWorker' in navigator&&location.protocol.startsWith('http')){
   const old=!!navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener('controllerchange',()=>{if(old&&state==='menu'&&!NET&&!$('lien').classList.contains('on'))location.reload()});
   navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready)
-    .then(()=>{$('off').textContent='Prêt pour le mode avion · v7'})
-    .catch(()=>{$('off').textContent=old?'Prêt pour le mode avion · v7':'Pas encore enregistré hors ligne'});
+    .then(()=>{$('off').textContent='Prêt pour le mode avion · v8'})
+    .catch(()=>{$('off').textContent=old?'Prêt pour le mode avion · v8':'Pas encore enregistré hors ligne'});
 }
 </script>
 </body>
